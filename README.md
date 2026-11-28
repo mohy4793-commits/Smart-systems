@@ -18,7 +18,8 @@ systems/          النسخة النهائية المعتمدة من كل نظ�
   06-real-estate/ التصميم العقاري
 archive/          النسخ السابقة للمقارنة والرجوع (لا تُستخدم)
 docs/             تقارير
-references/       مراجع بصرية مرتّبة حسب النوع (عقار، قضايا، إعلانات مفاهيمية) — انظر references/README.md
+project-instructions/  تعليمات جاهزة لمشاريع ChatGPT لكل نظام مطوَّر — انظر project-instructions/README.md
+references/       مراجع بصرية مرتّبة حسب النوع (عقار، قضايا، إعلانات مفاهيمية، شعارات) — انظر references/README.md
 ```
 
 **قاعدة التسمية:** `S` + رقم النظام + الاسم + الإصدار، مثل `S10-thinking-eye-v3.md`.
