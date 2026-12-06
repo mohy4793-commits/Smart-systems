@@ -8,22 +8,19 @@ Text of the original edition<sup>withselectedplates</sup>
 
 <!-- Page 2 -->
 
-<!-- Start of picture text -->
-Digitized by the Internet Archive<br>in 2009<br><!-- End of picture text -->
-
+Digitized by the Internet Archive
+in 2009
 http://www.archive.org/details/interactionofcolOOalbe
 
 <!-- Page 3 -->
 
-'^(^O^ ^CJ(^
+<!-- [Visual Plate / Page 3: no extractable text] -->
 
 <!-- Page 4 -->
 
 <!-- [Visual Plate / Page 4: no extractable text] -->
 
 <!-- Page 5 -->
-
-INTERACTION OF COLOR
 
 INTERACTION OF COLOR
 
@@ -732,12 +729,6 @@ For a more intensive experience, keep the area of the mixture larger than those 
 
 25
 
-> **[Text in Image / Page 51 (OCR)]**
->
-> BLUE
-> BLUE BLUE
-> GREEN GREEN
-
 <!-- Page 52 -->
 
 If we name 2 mixture parents A and B, and their mixture C, then our first task is to find C's, which are mixtures of A and B, another task will be " " B's conditioned by A " C, or, a third task, " " A's " " B " C.
@@ -774,9 +765,11 @@ For the sake of simpli< ity and to avoid difhcult complications, these mixtures 
 
 Sample arrangements:
 
-<!-- Start of picture text -->
-\ 3<br>5 \.<br>\<br>\<br>\<br><!-- End of picture text -->
-
+\ 3
+5 \.
+\
+\
+\
 AND REVERSED
 
 AND REVFRSE
@@ -948,9 +941,7 @@ Usually, as shown, a lower color tetrachord is transferred to a higher key, or o
 
 By keeping the stepping - up or do^vn - small, a spec iai effect of transparence is a( hieved called him color, to be desc ribed in Chapter X\'II.
 
-<!-- Start of picture text -->
-1<br><!-- End of picture text -->
-
+1
 <!-- Page 63 -->
 
 X V The middle mixture again — intersecting colors

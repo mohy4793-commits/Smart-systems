@@ -795,8 +795,6 @@ letter | 33
 
 <!-- Page 34 -->
 
-34 | thinking with tyPe
-
 34 | THINKING WITH TYPE
 ash ore
 2. a font thal has projective that reminds you to rem,
@@ -864,12 +862,16 @@ letter | 35
 
 **anatomy**
 
-<!-- Start of picture text -->
-caP height<br>x-height<br>baseline<br>stem bowl serif descender<br><!-- End of picture text -->
-
-<!-- Start of picture text -->
-ligature ascender<br>finial<br>terminal ascender<br>sPine<br>uPPercase small caPital<br>cross bar counter lowercase<br><!-- End of picture text -->
-
+caP height
+x-height
+baseline
+stem bowl serif descender
+ligature ascender
+finial
+terminal ascender
+sPine
+uPPercase small caPital
+cross bar counter lowercase
 36 | thinking with tyPe
 
 <!-- Page 37 -->
@@ -1377,16 +1379,47 @@ new york magazine Design: Chris Dixon, 2009. _This page detail mixes serif types
 
 lines of text set in all caPs can be tightly line-sPaced because they have no ascenders or descenders
 
-<!-- Start of picture text -->
-AMUSEMENT x SIMS 3 AMUSEMENT x SIMS 3 Veste blazer  Louis Vuitton Jean  Apc<br>Bague  et c ollier  Bon Ton ,<br>quartz fumé/Diamants  Pasquale Bruni<br>Chaussures  Louis Vuitto n<br>«  JE FINIRAI  Sièges Eames Plastic Side Chair verte,<br>Organic Chair rouge,<br>Tom Vac Rouge,<br>Pantone Chair Orange,<br>Wire Chair DKR rouge<br>PAR  METTRE LE  Vitra<br>BAZAR  UN PEU<br>PARTOUT ! »<br>SARA<br>FORESTIER<br>CASSE LA<br>BARAQUE  DANS<br>LES SIMS 3<br>Simuler avec une grande finesse ses traits psychologiques, personnaliser son avatar<br>avec tant de possibilités qu'elles le rendent unique, proposer une expérience interactive qui va au-<br>delà du simple jeu, et vous propulse dans les subtilités de nos modes de vie ? Voici un petit aperçu<br>de ce que propose  Les Sims 3 , dernier épisode de la saga culte lancée il y a tout juste dix ans.<br>Jeune actrice pleine d’énergie et aux réactions imprévisibles, Sara Forestier montre<br>dans chacun de ses rôles une grande créativité qu’elle exprime également depuis plusieurs années<br>dans la réalisation de courts-métrages. À l’affiche à la rentrée dans  Victor , une comédie<br>de Thomas Gilou sur les relations familiales, Sara était toute trouvée<br>pour casser la baraque dans  Les Sims 3  ! Et elle ne s’est pas gênée !<br>Photographie  François Rousseau<br>96   AMUSEMENT  NUMÉRO 5 JUIN 2009 97   AMUSEMENT   NUMÉRO 5 JUIN 2009<br><!-- End of picture text -->
-
+AMUSEMENT x SIMS 3 AMUSEMENT x SIMS 3 Veste blazer  Louis Vuitton Jean  Apc
+Bague  et c ollier  Bon Ton ,
+quartz fumé/Diamants  Pasquale Bruni
+Chaussures  Louis Vuitto n
+«  JE FINIRAI  Sièges Eames Plastic Side Chair verte,
+Organic Chair rouge,
+Tom Vac Rouge,
+Pantone Chair Orange,
+Wire Chair DKR rouge
+PAR  METTRE LE  Vitra
+BAZAR  UN PEU
+PARTOUT ! »
+SARA
+FORESTIER
+CASSE LA
+BARAQUE  DANS
+LES SIMS 3
+Simuler avec une grande finesse ses traits psychologiques, personnaliser son avatar
+avec tant de possibilités qu'elles le rendent unique, proposer une expérience interactive qui va au-
+delà du simple jeu, et vous propulse dans les subtilités de nos modes de vie ? Voici un petit aperçu
+de ce que propose  Les Sims 3 , dernier épisode de la saga culte lancée il y a tout juste dix ans.
+Jeune actrice pleine d’énergie et aux réactions imprévisibles, Sara Forestier montre
+dans chacun de ses rôles une grande créativité qu’elle exprime également depuis plusieurs années
+dans la réalisation de courts-métrages. À l’affiche à la rentrée dans  Victor , une comédie
+de Thomas Gilou sur les relations familiales, Sara était toute trouvée
+pour casser la baraque dans  Les Sims 3  ! Et elle ne s’est pas gênée !
+Photographie  François Rousseau
+96   AMUSEMENT  NUMÉRO 5 JUIN 2009 97   AMUSEMENT   NUMÉRO 5 JUIN 2009
 ###### amusement magazine
 
 Design: Alice Litscher, 2009. _This French culture magazine employs a startling mix of tightly leaded Didot capitals in roman and italic. Running text is set in Glypha._
 
-<!-- Start of picture text -->
-FREE PLAYERS FREE PLAYERS<br>« MA<br>PHILOSOPHIE<br>PASSE PAR<br>LE GAMEPLAY  »<br>KEITA TAKAHASHI<br>comme à son habitude, il a abreuvé ses confrères de réflexions rafraîchissantes sur le jeu vidéo. Mais, avant toute chose, il leur a montré sa nouvelle écharpe, qu’il porte encore sur lui  pour ce mini-séjour parisien. Confectionnée par Madame Takahashi mère, celle-ci  pour la Game Developers Conference, grand raout annuel de la profession où,  a notamment pour avantage de permettre au fiston d’y glisser ses mains afin  sur le service de téléchargement de la PS3 pour la somme quasi-ridicule  Quelques jours plus tôt, le game designer japonais était à San Francisco  de 3,99 euros. Cette écharpe à l’effigie du souriant Boy se révèle même  En cette fin du mois de mars, Keita Takahashi fait escale en France.  de les protéger en cas de grand froid. Ce précieux tricot est aussi  en date de Keita Takahashi, disponible depuis le mois de février  le premier « produit dérivé » de tranquillement singulière, résolument artisanale et conçue  remarquablement en phase avec le jeu qui l’a inspirée :  pour qu’on se sente bien quand on y met les mains. Noby Noby Boy , le dernier jeu<br>Photographie Clay Fighter  SébastienErwan HiguinenAgnetti<br>44   AMUSEMENT   NUMÉRO 5 JUIN 2009 45   AMUSEMENT   NUMÉRO 5 JUIN 2009<br><!-- End of picture text -->
-
+FREE PLAYERS FREE PLAYERS
+« MA
+PHILOSOPHIE
+PASSE PAR
+LE GAMEPLAY  »
+KEITA TAKAHASHI
+comme à son habitude, il a abreuvé ses confrères de réflexions rafraîchissantes sur le jeu vidéo. Mais, avant toute chose, il leur a montré sa nouvelle écharpe, qu’il porte encore sur lui  pour ce mini-séjour parisien. Confectionnée par Madame Takahashi mère, celle-ci  pour la Game Developers Conference, grand raout annuel de la profession où,  a notamment pour avantage de permettre au fiston d’y glisser ses mains afin  sur le service de téléchargement de la PS3 pour la somme quasi-ridicule  Quelques jours plus tôt, le game designer japonais était à San Francisco  de 3,99 euros. Cette écharpe à l’effigie du souriant Boy se révèle même  En cette fin du mois de mars, Keita Takahashi fait escale en France.  de les protéger en cas de grand froid. Ce précieux tricot est aussi  en date de Keita Takahashi, disponible depuis le mois de février  le premier « produit dérivé » de tranquillement singulière, résolument artisanale et conçue  remarquablement en phase avec le jeu qui l’a inspirée :  pour qu’on se sente bien quand on y met les mains. Noby Noby Boy , le dernier jeu
+Photographie Clay Fighter  SébastienErwan HiguinenAgnetti
+44   AMUSEMENT   NUMÉRO 5 JUIN 2009 45   AMUSEMENT   NUMÉRO 5 JUIN 2009
 letter | 53
 
 <!-- Page 54 -->
@@ -1717,9 +1750,7 @@ anti-aliasing creates an illusion of curves
 
 _Anti-aliasing_ creates the appearance of smooth curves on screen by changing the brightness of the pixels or sub-pixels along the edges of each letterform. Photoshop and other software packages allow designers to select strong or weak anti-aliasing. When displayed at very small sizes, strongly anti-aliased type can look blurry. It also increases the number of colors in an image file.
 
-<!-- Start of picture text -->
-anti-aliased letter bitmaPPed letter<br><!-- End of picture text -->
-
+anti-aliased letter bitmaPPed letter
 anti-aliased tyPe: smooth setting _(simulated screen capture)_
 
 anti-aliasing disabled: none setting _(simulated screen capture)_
@@ -1948,7 +1979,7 @@ letter | 83
 
 <!-- Page 85 -->
 
-{ **TEXT** }
+<!-- [Visual Plate / Page 85: no extractable text] -->
 
 <!-- Page 86 -->
 
@@ -2379,9 +2410,36 @@ Johnschen Kudos
 
 use space to express movement and change
 
-<!-- Start of picture text -->
-ion<br>t<br>a<br>e ex xp pexpaaa nnsionss i i o on n<br>ig r<br>migram tion<br>Marcos Kolthar Jason Hogg<br>o<br>o elimina ion<br>o<br>o<br>o<br>o<br>o<br>o<br>o<br>repetition<br>Heather Williams Heather Williams<br>t<br>t<br>t<br>t<br>t<br>t<br>t<br>t<br>t<br>t<br>t<br>t<br><!-- End of picture text -->
-
+ion
+t
+a
+e ex xp pexpaaa nnsionss i i o on n
+ig r
+migram tion
+Marcos Kolthar Jason Hogg
+o
+o elimina ion
+o
+o
+o
+o
+o
+o
+o
+repetition
+Heather Williams Heather Williams
+t
+t
+t
+t
+t
+t
+t
+t
+t
+t
+t
+t
 text | 107
 
 <!-- Page 108 -->
@@ -2767,9 +2825,33 @@ _Examples of student work from Maryland Institute College of Art_
 
 _Randomly spaced words break free from a rigidly justified column._ Lu Zhang
 
-<!-- Start of picture text -->
- Print situates words<br>in space more<br>situates words in space more relentlessly  relentlessly than<br>writing ever did.<br>than writing ever did.  Control of position  Writing moves words from the sound world to a world of visual space,<br>but print locks<br>is everything in print. Printed texts look  words into position<br>in this space.<br>machine-made, as they are. Typographic  Control of position<br>is everything in<br>control typically impresses most by its  print. Printed texts<br> look machine-made,<br>tidiness and invisibility: the lines perfectly  as they are.<br>moves words from the sound world  In handwriting, control of space tends to be ornamental, ornate.<br>regular, all justified on the right side,  Typographic control<br>to a world of visual space,  typically impresses<br>everything coming out even visually, and  most by its tidiness<br>but print locks words  and invisibility: the<br>without the aid of guidelines or ruled  lines perfectly regular,<br>into position in this space.  all justified on the  This is an insistent<br>borders that often occur in manuscripts.  right side, everything  world of cold,<br>In handwriting, control of space  coming out even  non-human, facts.<br>This is an insistent world of cold,   visually, and without<br>tends to be ornamental, ornate,  the aid of guidelines<br>non-human, facts. or ruled borders that<br>as in calligraphy. often occur in<br>manuscripts.<br><!-- End of picture text -->
-
+ Print situates words
+in space more
+situates words in space more relentlessly  relentlessly than
+writing ever did.
+than writing ever did.  Control of position  Writing moves words from the sound world to a world of visual space,
+but print locks
+is everything in print. Printed texts look  words into position
+in this space.
+machine-made, as they are. Typographic  Control of position
+is everything in
+control typically impresses most by its  print. Printed texts
+ look machine-made,
+tidiness and invisibility: the lines perfectly  as they are.
+moves words from the sound world  In handwriting, control of space tends to be ornamental, ornate.
+regular, all justified on the right side,  Typographic control
+to a world of visual space,  typically impresses
+everything coming out even visually, and  most by its tidiness
+but print locks words  and invisibility: the
+without the aid of guidelines or ruled  lines perfectly regular,
+into position in this space.  all justified on the  This is an insistent
+borders that often occur in manuscripts.  right side, everything  world of cold,
+In handwriting, control of space  coming out even  non-human, facts.
+This is an insistent world of cold,   visually, and without
+tends to be ornamental, ornate,  the aid of guidelines
+non-human, facts. or ruled borders that
+as in calligraphy. often occur in
+manuscripts.
 _Passages of flush left and flush right text hinge from a central axis._ Johnschen Kudos
 
 _Long, centered lines are bridges between narrow, ragged columns._ Benjamin Lutz
@@ -2794,9 +2876,29 @@ _Elements break away from a justified column._ Efrat Levush
 
 _A single line slides out of a justified block._ Kapila Chase
 
-<!-- Start of picture text -->
-Print situates  sound world to<br>words in space  a world of visual<br>more relentlessly  space, but print<br>than writing ever  locks words into<br>did. Writing moves  position in this<br>words from the space.<br>Control of  machine-made,<br>position is  as they are. In<br>everything in  handwriting,<br>print. Printed  control of space<br>texts look  tends to be<br>ornamental,  by its tidiness<br>ornate, as in  and invisibility:<br>calligraphy. the lines perfectly<br>Typographic  regular, all<br>control typically  justified on the<br>impresses most right side,<br>everything coming  in manuscripts.<br>out even visually,  This is an<br>and without the  insistent world of<br>aid of guidelines  cold, non-<br>or ruled borders  human, facts.<br>that often occur<br><!-- End of picture text -->
-
+Print situates  sound world to
+words in space  a world of visual
+more relentlessly  space, but print
+than writing ever  locks words into
+did. Writing moves  position in this
+words from the space.
+Control of  machine-made,
+position is  as they are. In
+everything in  handwriting,
+print. Printed  control of space
+texts look  tends to be
+ornamental,  by its tidiness
+ornate, as in  and invisibility:
+calligraphy. the lines perfectly
+Typographic  regular, all
+control typically  justified on the
+impresses most right side,
+everything coming  in manuscripts.
+out even visually,  This is an
+and without the  insistent world of
+aid of guidelines  cold, non-
+or ruled borders  human, facts.
+that often occur
 _Text is forced into a grid of ragged squares._ Kim Bender
 
 text | 119
@@ -2807,18 +2909,21 @@ text | 119
 
 Roman letters are designed to sit side by side, not on top of one another. Stacks of lowercase letters are especially awk ward because the ascenders and descenders make the vertical spacing appear uneven, and the varied width of the characters makes the stacks look precarious. (The letter _I_ is a perennial problem.) Capital letters form more stable stacks than lowercase letters. Centering the column helps to even out the differences in width. Many Asian writing systems, including Chinese, are traditionally written vertically; the square shape of the characters supports this orientation. The simplest way to make a line of Latin text vertical is to rotate the text from horizontal to vertical. This preserves the natural affinity among letters sitting on a line while creating a vertical axis.
 
-<!-- Start of picture text -->
-v v v v<br>e e e e<br>r r r r<br>t t t t<br>i i i i<br>g g g g<br>o o o o<br><!-- End of picture text -->
-
+v v v v
+e e e e
+r r r r
+t t t t
+i i i i
+g g g g
+o o o o
 **t ype crime**
 
 small caps, stacked
 
 book spines _Stacked letters sometimes appear on the spines of books, but vertical baselines are more common. Starting from the top and reading down is the dominant direction in the United States._
 
-<!-- Start of picture text -->
-a film by alfred HitcHcock vertigo vertigo<br>vertigo a film by alfred HitcHcock a film by alfred HitcHcock<br><!-- End of picture text -->
-
+a film by alfred HitcHcock vertigo vertigo
+vertigo a film by alfred HitcHcock a film by alfred HitcHcock
 _top to bottom bottom to top both directions_
 
 stacked lowercase
@@ -3263,12 +3368,30 @@ text | 129
 
 The placement and styling of captions affect the reader’s experience as well as the visual economy and impact of page layouts. Some readers are primarily attracted to pictures and captions, while others prefer to follow a dominant written narrative, consulting illustrations in support of the text. From a reader’s perspective, close proximity of captions and images is a welcome convenience. Placing captions adjacent to pictures is not always an efficient use of space, however. Designers should approach such problems editorially. If captions are essential to understanding the visual content, keep them close to the pictures. If their function is merely documentary, adjacency is more easily sacrificed.
 
-<!-- Start of picture text -->
-el banco de uno | Signage proposal | Agency: Saffron | Design:<br>Joshua Distler, Mike Abbink, Gabor Schreier, Virginia Sardón<br>el banco de uno<br>Signage proposal<br>Agency: Saffron<br>Design: Joshua Distler,<br>Mike Abbink, Gabor<br>Schreier, Virginia Sardón<br>el banco de uno<br>Signage proposal<br>Agency: Saffron<br>Design: Joshua Distler,<br>Mike Abbink, Gabor<br>Schreier, Virginia Sardón<br>Schreier, Virginia Sardón  Mike Abbink, Gabor  Design: Joshua Distler,  Agency: Saffron   Signage proposal el banco de uno<br><!-- End of picture text -->
-
-<!-- Start of picture text -->
-C Zoom // Política 2.0 >><br>José Sócrates COMO SÉ FAZ UMA<br>CAMPANHAWEB 2.0<br>contrata equipade Obama paraas legislativas de cada texto nesta nova forma de comunicação,que replica o estilo de linguagem dos SMS, masSão 140 caracteres de cada vez. O limite máximoé mais concisa e directa. Com a diferença deTWITTERas mensagens enviadas ficarem acessíveis atodos os seguidores. Há quem diga que éapenas uma moda, mas a Presidênciada República já aderiu, tal como16 deputados portugueses. forma de comunicação antiquada entre os partidose os seus militantes. Foi desta forma que PauloO contacto por SMS já pode ser considerado umaPortas anunciou, por exemplo, os candidatos doSMSCDS às eleições europeias. Agora o PS querintroduzir uma novidade: enviar SMS porbluetooth aos habitantes que tenhamessa tecnologia activa nas regiõespor onde passar a caravana dacampanha socialista. partidos com os seus militantes e simpatizantes.Não apenas para enviar informações sobreÉ a forma de comunicação mais tradicional dosactividades partidárias, mas sobretudo paraE-MAILrecolher opiniões. “Na altura em que criámosum endereço específico para receberqueixas sobre a ASAE recebíamos maisde 300 emails por dia”, aponta osecretário-geral do CDS,João Moreira.<br>A empresa Blue State trabalhou a área<br>online da candidatura de Obama. A<br>maioria absoluta PS é o novo desafio<br>ADRIANO NOBRE adriano.nobre@ionline.pt O caminho para a maioria absoluta atépode não passar pelo Twitter, mas a cam-panha de José Sócrates nas próximaseleições legislativas vai ter nas redessociais um palco privilegiado para ten-tar criar uma onda de entusiasmo e mili-tância socialista entre os eleitores.sidência dos Estados Unidos é a referên-cia desta estratégia. E a tentativa de repli-car a “mudança” democrata em Washing-ton vai contar com um contributo depeso: o Partido Socialista contratou osserviços da Blue State Digital, empresaresponsável pelo desenvolvimento davertente online e multimédia da campa-nha do agora presidente Barack Obama. i tro, o objectivo é transportar para Por-tugal o conceito de campanha de proxi-midade adoptada por Obama. Com con-tactos diários através de emails, SMS,fóruns online e redes sociais como o Face-book, o Hi5, o Twitter ou o Flickr.militantes, cimentar simpatias e garan-tir presenças nas actividades da campa-nha socialista – ou seja, um trabalho defundo junto das bases do partido com oobjectivo de alargar ao máximo o uni-verso de votantes do PS. E que terá naimagem de Sócrates – à semelhança deObama nas eleições norte-americanas –o foco essencial de toda a comunicação.será anunciado oficialmente no final deJunho, data em que alguns administra-dores da empresa virão a Portugal “paradefinir toda a metodologia de trabalhoaté às eleições legislativas”, avançou ao i ricana com o PS teve início antes do con- junto do gabinete do primeiro-minis- a mesma fonte.A candidatura de Barack Obama à pre-Segundo informações recolhidas peloAs palavras de ordem são angariar novosO acordo com a Blue State Digital sóA colaboração da empresa norte-ame- A concepção dosite Sócrates2009foi o primeiro frutoda colaboraçãocom a Blue Stategresso do partido, em Fevereiro. “Esti-veram no congresso, onde já deram algu-mas ideias, e desde então temos estadoem contacto permanente para decidir aparte operacional de algumas iniciativasque queremos desenvolver”, como o enviode SMS por bluetooth para as localida-des por onde passar a caravana da cam-panha socialista nas legislativas.movimento online de apoio à reeleiçãodo primeiro-ministro, é um exemplo des-sa colaboração. O projecto replica algu-mas receitas online na candidatura deObama à presidência norte-americana,comovídeos ou a promoção de fóruns. O des-taque vai porém para a rede social MyMov,que pretende unir simpatizantes e criar“uma estrutura paralela de pessoas nãovinculadas ao partido”.site my.barackobama.com, plataformaque recolheu os donativos e a angaria-ção de voluntários para a candidatura.E o resultado foi avassalador: 3 milhõesde donativos pessoais, 368 milhões deeuros angariados e 2 milhões de partici-pantes em redes sociais na internet.tos com os democratas, a Blue State jácolaborou com o Partido Trabalhistainglês. O acordo com o PS é um novo pas-so na internacionalização da empresa,que vê nesta colaboração uma possívelponte para o mercado brasileiro.O site Sócrates2009, descrito como umA Blue State foi a empresa que criou oAlém de ter trabalhado nestes projec-a aposta em chats, emissão de de amizade ou trabalho em suporte online, por quenão aproveitá-la para aumentar a quantidade deSe uma rede social serve para alimentar relaçõesvotos? A diferença está apenas na transformaçãoFACEBOOKdo conceito de “amigo” em “eleitor”. BarackObama conseguiu reunir mais de 6 milhõesde “amigos” no Facebook. Os partidosportugueses não são assim tãopresidenciais norte-americanas pôs a internet nocentro das atenções de todos os políticos. OsA campanha de Barack Obama para as eleiçõesprincipais partidos portugueses já estão online háINTERNETvários anos, mas dão cada vez mais importânciaambiciosos, mas vão estara esta plataforma na sua comunicação comos eleitores. A aposta em vídeos etodos presentes.podcasts é um hábito. As emissõesem directo crescem. Não estaronline é não existir. Não vá o diabo tecê-las:é melhorestarna internetPartidos já não dispensama presença nas redes sociais,mas ainda acreditam quea campanha vai decidir-senos“Essencial”, “prioritário” e “indispensá-vel”. As palavras são unânimes no dis-curso dos responsáveis pelos principaispartidos portugueses: estar online é essen-cial, ser visto nas redes sociais é priori-tário, alimentar a interactividade comos cidadãos é indispensável. Por isso,estão todos presentes. PS, PSD, CDS, Blo-co de Esquerda (BE) e PCP apostam cadavez mais na web 2.0 para comunicar como eleitor. O retorno, garantem, “é muitoimportante”. Mas ainda não é decisivo.gem a sério para o online, mas ainda inci-piente. Agora vai ser um pouco melhor,embora às vezes sinta que as aposta sãofeitas não tanto pelo conteúdo como pelasnotícias que podem gerar”, diz o secre-tário-geral adjunto do PSD, Emídio Guer-reiro. Apesar das reticências, o social--democrata não tem dúvidas: “É inegá-vel que estas formas de comunicaçãoenvolvem mais as pessoas e é impossí-vel um partido moderno não estar pre-sente.” Assim, o PSD está a “alimentaruma presença dinâmica e de interacção”com os eleitores. Além do site oficial, opartido já tem conta no Twitter e noFacebook. Na próxima semana apresen-tará novidades: “Toda a nossa campa-nha vai apostar na envolvência e na pro-cura de feedback dos cidadãos”, garan-te Emídio Guerreiro.cia“Em 2005 houve uma primeira vira-O PCP também não nega a importân-da  media internet, tradicionaismas não a considera “essencial para garantir o voto, ou criarlaços mais fortes”. “Nesse aspecto, con-tinuamos convictos de que o contactopessoal e directo continua a ser a melhorarma”, defende Sofia Grilo, colaborado-ra do departamento de propaganda doPCP e gestora dos sites institucionais.a estar online”, desde 1996. E tem aumen-tado sucessivamente a oferta de conteú-dos. Vídeos online, fóruns digitais e pro-grama de rádio em podcast são já umhábito. Para a semana, e porque é “neces-sário ter uma visão integrada da comu-nicação política”, serão anunciadas con-tas no Twitter, no Facebook e no Flickr.Tal como no MySpace e Hi5. Tudo “agre-gado no portal Esquerda.net, um canalinformativo actualizado diariamente”.“O acesso às notícias alterou-se muito ejá há pessoas que só consomem infor-mação através de sites ou redes sociais.Os partidos não podem alhear-se disso”,constata Jorge Costa, director de cam-panha do BE para as europeias. Daí aemissão de debates na internet ou o apro-veitamento “dos perfis, ou blogues dosmilitantes”, como “instrumento de comu-nicação, comentário ou alerta para acti-vidades do BE”.até porque “o número de adesões e res-postas” às iniciativas do partido na inter-net “tem aumentado consideravelmen-te”, diz o secretário-geral, João Almeida.Embora “convicto da importância daweb 2.0”, o responsável defende que nes-ta área “é impossível comparar Portugalcom os Estados Unidos”. “O nosso elei-torado não tem a mesma apetência queos norte-americanos pela internet.”O partido sublinha que foi “o primeiroRedes onde o BE já marca presença.É o caminho que o CDS quer trilhar,<br>16 —13 Maio 2009 —13 Maio 2009 17<br><!-- End of picture text -->
-
+el banco de uno | Signage proposal | Agency: Saffron | Design:
+Joshua Distler, Mike Abbink, Gabor Schreier, Virginia Sardón
+el banco de uno
+Signage proposal
+Agency: Saffron
+Design: Joshua Distler,
+Mike Abbink, Gabor
+Schreier, Virginia Sardón
+el banco de uno
+Signage proposal
+Agency: Saffron
+Design: Joshua Distler,
+Mike Abbink, Gabor
+Schreier, Virginia Sardón
+Schreier, Virginia Sardón  Mike Abbink, Gabor  Design: Joshua Distler,  Agency: Saffron   Signage proposal el banco de uno
+C Zoom // Política 2.0 >>
+José Sócrates COMO SÉ FAZ UMA
+CAMPANHAWEB 2.0
+contrata equipade Obama paraas legislativas de cada texto nesta nova forma de comunicação,que replica o estilo de linguagem dos SMS, masSão 140 caracteres de cada vez. O limite máximoé mais concisa e directa. Com a diferença deTWITTERas mensagens enviadas ficarem acessíveis atodos os seguidores. Há quem diga que éapenas uma moda, mas a Presidênciada República já aderiu, tal como16 deputados portugueses. forma de comunicação antiquada entre os partidose os seus militantes. Foi desta forma que PauloO contacto por SMS já pode ser considerado umaPortas anunciou, por exemplo, os candidatos doSMSCDS às eleições europeias. Agora o PS querintroduzir uma novidade: enviar SMS porbluetooth aos habitantes que tenhamessa tecnologia activa nas regiõespor onde passar a caravana dacampanha socialista. partidos com os seus militantes e simpatizantes.Não apenas para enviar informações sobreÉ a forma de comunicação mais tradicional dosactividades partidárias, mas sobretudo paraE-MAILrecolher opiniões. “Na altura em que criámosum endereço específico para receberqueixas sobre a ASAE recebíamos maisde 300 emails por dia”, aponta osecretário-geral do CDS,João Moreira.
+A empresa Blue State trabalhou a área
+online da candidatura de Obama. A
+maioria absoluta PS é o novo desafio
+ADRIANO NOBRE adriano.nobre@ionline.pt O caminho para a maioria absoluta atépode não passar pelo Twitter, mas a cam-panha de José Sócrates nas próximaseleições legislativas vai ter nas redessociais um palco privilegiado para ten-tar criar uma onda de entusiasmo e mili-tância socialista entre os eleitores.sidência dos Estados Unidos é a referên-cia desta estratégia. E a tentativa de repli-car a “mudança” democrata em Washing-ton vai contar com um contributo depeso: o Partido Socialista contratou osserviços da Blue State Digital, empresaresponsável pelo desenvolvimento davertente online e multimédia da campa-nha do agora presidente Barack Obama. i tro, o objectivo é transportar para Por-tugal o conceito de campanha de proxi-midade adoptada por Obama. Com con-tactos diários através de emails, SMS,fóruns online e redes sociais como o Face-book, o Hi5, o Twitter ou o Flickr.militantes, cimentar simpatias e garan-tir presenças nas actividades da campa-nha socialista – ou seja, um trabalho defundo junto das bases do partido com oobjectivo de alargar ao máximo o uni-verso de votantes do PS. E que terá naimagem de Sócrates – à semelhança deObama nas eleições norte-americanas –o foco essencial de toda a comunicação.será anunciado oficialmente no final deJunho, data em que alguns administra-dores da empresa virão a Portugal “paradefinir toda a metodologia de trabalhoaté às eleições legislativas”, avançou ao i ricana com o PS teve início antes do con- junto do gabinete do primeiro-minis- a mesma fonte.A candidatura de Barack Obama à pre-Segundo informações recolhidas peloAs palavras de ordem são angariar novosO acordo com a Blue State Digital sóA colaboração da empresa norte-ame- A concepção dosite Sócrates2009foi o primeiro frutoda colaboraçãocom a Blue Stategresso do partido, em Fevereiro. “Esti-veram no congresso, onde já deram algu-mas ideias, e desde então temos estadoem contacto permanente para decidir aparte operacional de algumas iniciativasque queremos desenvolver”, como o enviode SMS por bluetooth para as localida-des por onde passar a caravana da cam-panha socialista nas legislativas.movimento online de apoio à reeleiçãodo primeiro-ministro, é um exemplo des-sa colaboração. O projecto replica algu-mas receitas online na candidatura deObama à presidência norte-americana,comovídeos ou a promoção de fóruns. O des-taque vai porém para a rede social MyMov,que pretende unir simpatizantes e criar“uma estrutura paralela de pessoas nãovinculadas ao partido”.site my.barackobama.com, plataformaque recolheu os donativos e a angaria-ção de voluntários para a candidatura.E o resultado foi avassalador: 3 milhõesde donativos pessoais, 368 milhões deeuros angariados e 2 milhões de partici-pantes em redes sociais na internet.tos com os democratas, a Blue State jácolaborou com o Partido Trabalhistainglês. O acordo com o PS é um novo pas-so na internacionalização da empresa,que vê nesta colaboração uma possívelponte para o mercado brasileiro.O site Sócrates2009, descrito como umA Blue State foi a empresa que criou oAlém de ter trabalhado nestes projec-a aposta em chats, emissão de de amizade ou trabalho em suporte online, por quenão aproveitá-la para aumentar a quantidade deSe uma rede social serve para alimentar relaçõesvotos? A diferença está apenas na transformaçãoFACEBOOKdo conceito de “amigo” em “eleitor”. BarackObama conseguiu reunir mais de 6 milhõesde “amigos” no Facebook. Os partidosportugueses não são assim tãopresidenciais norte-americanas pôs a internet nocentro das atenções de todos os políticos. OsA campanha de Barack Obama para as eleiçõesprincipais partidos portugueses já estão online háINTERNETvários anos, mas dão cada vez mais importânciaambiciosos, mas vão estara esta plataforma na sua comunicação comos eleitores. A aposta em vídeos etodos presentes.podcasts é um hábito. As emissõesem directo crescem. Não estaronline é não existir. Não vá o diabo tecê-las:é melhorestarna internetPartidos já não dispensama presença nas redes sociais,mas ainda acreditam quea campanha vai decidir-senos“Essencial”, “prioritário” e “indispensá-vel”. As palavras são unânimes no dis-curso dos responsáveis pelos principaispartidos portugueses: estar online é essen-cial, ser visto nas redes sociais é priori-tário, alimentar a interactividade comos cidadãos é indispensável. Por isso,estão todos presentes. PS, PSD, CDS, Blo-co de Esquerda (BE) e PCP apostam cadavez mais na web 2.0 para comunicar como eleitor. O retorno, garantem, “é muitoimportante”. Mas ainda não é decisivo.gem a sério para o online, mas ainda inci-piente. Agora vai ser um pouco melhor,embora às vezes sinta que as aposta sãofeitas não tanto pelo conteúdo como pelasnotícias que podem gerar”, diz o secre-tário-geral adjunto do PSD, Emídio Guer-reiro. Apesar das reticências, o social--democrata não tem dúvidas: “É inegá-vel que estas formas de comunicaçãoenvolvem mais as pessoas e é impossí-vel um partido moderno não estar pre-sente.” Assim, o PSD está a “alimentaruma presença dinâmica e de interacção”com os eleitores. Além do site oficial, opartido já tem conta no Twitter e noFacebook. Na próxima semana apresen-tará novidades: “Toda a nossa campa-nha vai apostar na envolvência e na pro-cura de feedback dos cidadãos”, garan-te Emídio Guerreiro.cia“Em 2005 houve uma primeira vira-O PCP também não nega a importân-da  media internet, tradicionaismas não a considera “essencial para garantir o voto, ou criarlaços mais fortes”. “Nesse aspecto, con-tinuamos convictos de que o contactopessoal e directo continua a ser a melhorarma”, defende Sofia Grilo, colaborado-ra do departamento de propaganda doPCP e gestora dos sites institucionais.a estar online”, desde 1996. E tem aumen-tado sucessivamente a oferta de conteú-dos. Vídeos online, fóruns digitais e pro-grama de rádio em podcast são já umhábito. Para a semana, e porque é “neces-sário ter uma visão integrada da comu-nicação política”, serão anunciadas con-tas no Twitter, no Facebook e no Flickr.Tal como no MySpace e Hi5. Tudo “agre-gado no portal Esquerda.net, um canalinformativo actualizado diariamente”.“O acesso às notícias alterou-se muito ejá há pessoas que só consomem infor-mação através de sites ou redes sociais.Os partidos não podem alhear-se disso”,constata Jorge Costa, director de cam-panha do BE para as europeias. Daí aemissão de debates na internet ou o apro-veitamento “dos perfis, ou blogues dosmilitantes”, como “instrumento de comu-nicação, comentário ou alerta para acti-vidades do BE”.até porque “o número de adesões e res-postas” às iniciativas do partido na inter-net “tem aumentado consideravelmen-te”, diz o secretário-geral, João Almeida.Embora “convicto da importância daweb 2.0”, o responsável defende que nes-ta área “é impossível comparar Portugalcom os Estados Unidos”. “O nosso elei-torado não tem a mesma apetência queos norte-americanos pela internet.”O partido sublinha que foi “o primeiroRedes onde o BE já marca presença.É o caminho que o CDS quer trilhar,
+16 —13 Maio 2009 —13 Maio 2009 17
 i Newspaper, 2009. Design: Nick Mrozowski. © www.ionline.pt. _Captions tell a story in this layout from the Portuguese newspaper_ i.
 
 130 | thinking with type
@@ -3277,18 +3400,14 @@ i Newspaper, 2009. Design: Nick Mrozowski. © www.ionline.pt. _Captions tell a s
 
 captions change the meaning of pictures
 
-<!-- Start of picture text -->
-Why is the clown sad? How to artfully<br>display a work of art.<br><!-- End of picture text -->
-
-<!-- Start of picture text -->
-Don’t put a tiny piece of furniture under a<br>large painting, or vice versa.<br><!-- End of picture text -->
-
-<!-- Start of picture text -->
-Avoid overpowering a delicate work of art<br>with a heavy frame.<br><!-- End of picture text -->
-
-<!-- Start of picture text -->
-Don’t hang objects over a child’s bed,<br>especially depressing objects.<br><!-- End of picture text -->
-
+Why is the clown sad? How to artfully
+display a work of art.
+Don’t put a tiny piece of furniture under a
+large painting, or vice versa.
+Avoid overpowering a delicate work of art
+with a heavy frame.
+Don’t hang objects over a child’s bed,
+especially depressing objects.
 captions for the web _Online content management systems coordinate pictures and captions in a database. Designers use rules, frames, overlays, and color blocks to visually connect images and captions, creating coherent units. Shown here are four different ways to style captions for the web._
 
 ###### interactive web captions
@@ -3565,16 +3684,14 @@ Katie Burk, Paulo Lopez
 
 applying styles structurally
 
-<!-- Start of picture text -->
-<h1><br><h2><br><h3><br><!-- End of picture text -->
-
+<h1>
+<h2>
+<h3>
 ```
 <class=“time”>
 ```
 
-<!-- Start of picture text -->
- <p><br><!-- End of picture text -->
-
+<p>
 _These typographic variations were generated in CSS using the structural hierarchy presented above._
 
 _Examples of work by staff designers in a workshop at National Public Radio, 2010._
@@ -3609,9 +3726,40 @@ In the real world of graphic design, managing large quantities of text is a rout
 
 classified ads, or a page from a college course catalog. Numbering the elements in the list gives you a graphic element to manipulate. Design a poster that presents the content in a visually interesting way. Work with style sheets to test different type treatments quickly and consistently.
 
-<!-- Start of picture text -->
-�� Recycle. A bad solution for one problem could be a good solution for another. �� Think about your idea while falling asleep or waking up. �� Visualize the competition. Make  -<br>a map showing where your<br>problem, product, client, or<br>�� Compare and connect. Find metaphors for your problem.  �� Empathize. Imagine yourself as  concept sits in relation to similar or competing problems or ideas.<br>�� Sketch in 3D. Make models with cardboard and tape instead of  the user, reader, or client. �� Drink tea. �� Sketch. Make quick, simple diagrams of different ideas.<br>pencil and paper.<br>��<br>Think like a curator. Collect everything you know about the problem. Display your data and look for meaningful patterns �� If your problem is overwhelming (“end global warming” or  �� Take a walk or take a shower. �� Make a word map. Write down the problem on the middle of a piece of paper. Diagram everything you can think of about the problem (context, history, similar problems, competing ideas, available resources, etc). � Do a Google check. Who else has solved your problem?<br>� “design a universal typeface”), break it down into smaller parts<br>Triangulate. Identify three sides of the problem, such as “audience,” “voice,” and “message.” Collect and organize ideas in these categories. �� Ask people about their personal experiences. (“get people to walk more” or “design six letters”). �� Think like an anthropologist. Observe people doing an activity related to your problem (using a product, completing a task, taking the bus, etc.) �� Write down every obvious solution you can think of in order to clear your mind for something new. �<br>Think like a journalist. Ask who,<br>what, when, where, why.<br>��<br>Chew more gum. Research shows<br>that chewing gum not only cleans<br>your teeth but loosens up your<br>mind and makes you smarter. ��<br>������������� Go shopping.<br>        40  tips and tricks  4  getting in the mood  2  get ideas<br>��<br>� Look for solutions you admire. Analyze why you admire them. Apply thinking from another field to your problem. (“How would a zoologist design a backpack?” “How would a chef<br>choose a color palette?”)<br>��<br>� Make a cube. Take an idea or problem and describe, compare,  � Rewrite the problem. If the problem is “X,” change it to “Why?” Eat less food. Digesting a big lunch consumes energy that your brain could be using to get ideas. �� Put all your ideas on index cards. Compare them. Sort them. Rank them.<br>analyze (break down), associate,<br>� Imagine the obvious solution. Now, imagine its opposite. apply, and argue for and against it. If working in a team, assign a different side of the cube to each person. �� Ask people what they like and don’t like. �� Find a place where you can pin up your ideas and look at them as a group. �� Wear five hats. Evaluate an idea from five different perspectives. White=information. Red=emotion. Yellow=optimism. Black=pessimism. Green=growth. Blue=process<br>�� ��<br>� Make a word salad. Write down every word you can think of that relates to the problem. Sort the words to discover patterns and ideas. Ask people what they wish for. �� Visualize the bigger picture. Make a diagram showing how your problem fits into larger systems. For example, a shopping bag relates to how people shop,  Think like an interior decorator. Create a mood board with magazine clippings, fabric samples, snapshots, key words, etc. �� Design a system or tool instead of an object or artifact.<br>�� �� Set constraints. Cut down on brain clutter by limiting yourself to a particular material, size, vocabulary, etc. how bags are manufactured and shipped, and what happens to bags when people are finished with them. �� Find a place to think where you won’t be distracted by other tasks.<br>When you hit a dead end, try  �<br>again later Go to the library. Books are<br>�� Simplify. Explain your idea in a  packed with information and inspiration.<br>single sentence.<br>designed by sabrina kogan<br><!-- End of picture text -->
-
+�� Recycle. A bad solution for one problem could be a good solution for another. �� Think about your idea while falling asleep or waking up. �� Visualize the competition. Make  -
+a map showing where your
+problem, product, client, or
+�� Compare and connect. Find metaphors for your problem.  �� Empathize. Imagine yourself as  concept sits in relation to similar or competing problems or ideas.
+�� Sketch in 3D. Make models with cardboard and tape instead of  the user, reader, or client. �� Drink tea. �� Sketch. Make quick, simple diagrams of different ideas.
+pencil and paper.
+��
+Think like a curator. Collect everything you know about the problem. Display your data and look for meaningful patterns �� If your problem is overwhelming (“end global warming” or  �� Take a walk or take a shower. �� Make a word map. Write down the problem on the middle of a piece of paper. Diagram everything you can think of about the problem (context, history, similar problems, competing ideas, available resources, etc). � Do a Google check. Who else has solved your problem?
+� “design a universal typeface”), break it down into smaller parts
+Triangulate. Identify three sides of the problem, such as “audience,” “voice,” and “message.” Collect and organize ideas in these categories. �� Ask people about their personal experiences. (“get people to walk more” or “design six letters”). �� Think like an anthropologist. Observe people doing an activity related to your problem (using a product, completing a task, taking the bus, etc.) �� Write down every obvious solution you can think of in order to clear your mind for something new. �
+Think like a journalist. Ask who,
+what, when, where, why.
+��
+Chew more gum. Research shows
+that chewing gum not only cleans
+your teeth but loosens up your
+mind and makes you smarter. ��
+������������� Go shopping.
+        40  tips and tricks  4  getting in the mood  2  get ideas
+��
+� Look for solutions you admire. Analyze why you admire them. Apply thinking from another field to your problem. (“How would a zoologist design a backpack?” “How would a chef
+choose a color palette?”)
+��
+� Make a cube. Take an idea or problem and describe, compare,  � Rewrite the problem. If the problem is “X,” change it to “Why?” Eat less food. Digesting a big lunch consumes energy that your brain could be using to get ideas. �� Put all your ideas on index cards. Compare them. Sort them. Rank them.
+analyze (break down), associate,
+� Imagine the obvious solution. Now, imagine its opposite. apply, and argue for and against it. If working in a team, assign a different side of the cube to each person. �� Ask people what they like and don’t like. �� Find a place where you can pin up your ideas and look at them as a group. �� Wear five hats. Evaluate an idea from five different perspectives. White=information. Red=emotion. Yellow=optimism. Black=pessimism. Green=growth. Blue=process
+�� ��
+� Make a word salad. Write down every word you can think of that relates to the problem. Sort the words to discover patterns and ideas. Ask people what they wish for. �� Visualize the bigger picture. Make a diagram showing how your problem fits into larger systems. For example, a shopping bag relates to how people shop,  Think like an interior decorator. Create a mood board with magazine clippings, fabric samples, snapshots, key words, etc. �� Design a system or tool instead of an object or artifact.
+�� �� Set constraints. Cut down on brain clutter by limiting yourself to a particular material, size, vocabulary, etc. how bags are manufactured and shipped, and what happens to bags when people are finished with them. �� Find a place to think where you won’t be distracted by other tasks.
+When you hit a dead end, try  �
+again later Go to the library. Books are
+�� Simplify. Explain your idea in a  packed with information and inspiration.
+single sentence.
+designed by sabrina kogan
 Sabrina Kogan
 
 146 | thinking with type
@@ -3620,16 +3768,26 @@ Sabrina Kogan
 
 my design kicks your content’s ass
 
-<!-- Start of picture text -->
-1 2 3 4 5 6 7 8 9  Triangulate. Identify three sides of the problem, such as “audience,” “voice,” and “message.” Collect and organize ideas in these categories.Make a cube. Take an idea or problem and describe, compare, analyze (break down), associate, apply, and argue for and against it. If working in a team, assign a different side of the cube to each person.Think like a journalist. Ask who, what, when, where, why.Make a word salad. Write down every word you can think of that relates to the problem. Sort the words to discover patterns and ideas.Do a Google check. Who else has solved your problem?Go to the library. Books are packed with information and inspiration.Rewrite the problem. If the problem is “X,” change it to “Why?”Imagine the obvious solution. Now, imagine its opposite.Look for solutions you admire. Analyze why you admire them. 21 22 23 24 25 26 27 28 29  Find a place to think where you won’t be distracted by other tasks.Take a walk or take a shower.Go shopping.Drink tea.Eat less food. Digesting a big lunch consumes energy that your brain could be using to get ideas.Chew more gum. Research shows that chewing gum not only cleans your teeth but loosens up your mind and makes you smarter.Put all your ideas on index cards. Compare them. Sort them. Rank them.Think about your idea while falling asleep or waking up.Wear five hats. Evaluate an idea from five different perspectives. White=information (What are the facts?). Red=emotion (How does the idea make you feel?). Yellow=optimism (What’s great about the idea?). Black=pessimism (What’s wrong with the idea?).  Green=growth (What are alternatives to the idea?). Blue=process (How is the evaluation process going?).<br>10 11 12 13 14 15 16 17 18  Think like an interior decorator. Create a mood board with magazine clippings, fabric samples, snapshots, key words, etc.Find a place where you can pin up your ideas and look at them as a group.Apply thinking from another field to your problem. (“How would a zoologist design a backpack?” “How would a chef choose a color palette?”)If your problem is overwhelming (“end global warming” or “design a universal typeface”), break it down into smaller parts (“get people to walk more” or “design six letters”).Make a word map. Write down the problem on the middle of a piece of paper. Diagram everything you can think of about the problem (context, history, similar problems, competing ideas, available resources, etc).Write down every obvious solution you can think of in order to clear your mind for something new.Think like a curator. Collect everything you know about the problem. Display your data and look for meaningful patterns.Think like an anthropologist. Observe people doing an activity related to your problem (using a product, completing a task, taking the bus, etc.)Ask people what they like and don’t like. 30 31 32 33 34 35 36 37 38 39  Sketch. Make quick, simple diagrams of different ideas.Sketch in 3D. Make models with cardboard and tape instead of pencil and paper. Visualize the competition. Make a map showing where your problem, product, client, or concept sits in relation to similar or competing problems or ideas.Visualize the bigger picture. Make a diagram showing how your problem fits into larger systems. For example, a shopping bag relates to how people shop, how bags are manufactured and shipped, and what happens to bags when people are finished with them.Design a system or tool instead of an object or artifact.Compare and connect. Find metaphors for your problem.Empathize. Imagine yourself as the user, reader, or client.Simplify. Explain your idea in a single sentence.Set constraints. Cut down on brain clutter by limiting yourself to a particular material, size, vocabulary, etc.Recycle. A bad solution for one problem could be a good solution for another.<br>19  Ask people what they wish for. 40  When you hit a dead end, try again later.<br>20  Ask people about their personal experiences.<br><!-- End of picture text -->
-
+1 2 3 4 5 6 7 8 9  Triangulate. Identify three sides of the problem, such as “audience,” “voice,” and “message.” Collect and organize ideas in these categories.Make a cube. Take an idea or problem and describe, compare, analyze (break down), associate, apply, and argue for and against it. If working in a team, assign a different side of the cube to each person.Think like a journalist. Ask who, what, when, where, why.Make a word salad. Write down every word you can think of that relates to the problem. Sort the words to discover patterns and ideas.Do a Google check. Who else has solved your problem?Go to the library. Books are packed with information and inspiration.Rewrite the problem. If the problem is “X,” change it to “Why?”Imagine the obvious solution. Now, imagine its opposite.Look for solutions you admire. Analyze why you admire them. 21 22 23 24 25 26 27 28 29  Find a place to think where you won’t be distracted by other tasks.Take a walk or take a shower.Go shopping.Drink tea.Eat less food. Digesting a big lunch consumes energy that your brain could be using to get ideas.Chew more gum. Research shows that chewing gum not only cleans your teeth but loosens up your mind and makes you smarter.Put all your ideas on index cards. Compare them. Sort them. Rank them.Think about your idea while falling asleep or waking up.Wear five hats. Evaluate an idea from five different perspectives. White=information (What are the facts?). Red=emotion (How does the idea make you feel?). Yellow=optimism (What’s great about the idea?). Black=pessimism (What’s wrong with the idea?).  Green=growth (What are alternatives to the idea?). Blue=process (How is the evaluation process going?).
+10 11 12 13 14 15 16 17 18  Think like an interior decorator. Create a mood board with magazine clippings, fabric samples, snapshots, key words, etc.Find a place where you can pin up your ideas and look at them as a group.Apply thinking from another field to your problem. (“How would a zoologist design a backpack?” “How would a chef choose a color palette?”)If your problem is overwhelming (“end global warming” or “design a universal typeface”), break it down into smaller parts (“get people to walk more” or “design six letters”).Make a word map. Write down the problem on the middle of a piece of paper. Diagram everything you can think of about the problem (context, history, similar problems, competing ideas, available resources, etc).Write down every obvious solution you can think of in order to clear your mind for something new.Think like a curator. Collect everything you know about the problem. Display your data and look for meaningful patterns.Think like an anthropologist. Observe people doing an activity related to your problem (using a product, completing a task, taking the bus, etc.)Ask people what they like and don’t like. 30 31 32 33 34 35 36 37 38 39  Sketch. Make quick, simple diagrams of different ideas.Sketch in 3D. Make models with cardboard and tape instead of pencil and paper. Visualize the competition. Make a map showing where your problem, product, client, or concept sits in relation to similar or competing problems or ideas.Visualize the bigger picture. Make a diagram showing how your problem fits into larger systems. For example, a shopping bag relates to how people shop, how bags are manufactured and shipped, and what happens to bags when people are finished with them.Design a system or tool instead of an object or artifact.Compare and connect. Find metaphors for your problem.Empathize. Imagine yourself as the user, reader, or client.Simplify. Explain your idea in a single sentence.Set constraints. Cut down on brain clutter by limiting yourself to a particular material, size, vocabulary, etc.Recycle. A bad solution for one problem could be a good solution for another.
+19  Ask people what they wish for. 40  When you hit a dead end, try again later.
+20  Ask people about their personal experiences.
 _Examples of student work from Maryland Institute College of Art_ .
 
 ###### Becky Slogeris
 
-<!-- Start of picture text -->
-1 Triangulate. Identify three sides of the problem, such as “audience,” “voice,” and “message.” Collect and organize ideas in these categories. 12 Apply thinking from another field  to your problem. (“How would a zoologist design a backpack?” “How would a chef choose a color palette?”) 25 Go shopping. Visit the mall or auto repair store for surprising inspiration.<br>4235678 Make a cube.  Take an idea or problem and describe, compare, analyze (break down), associate, apply, and argue for and against it. If working in a team, assign a different side of the cube to each person. Think like a journalist.  Ask who, what, when, where, why. Make a word salad.  Write down every word you can think of that relates to the problem. Sort the words to discover patterns and ideas. Do a Google check.  Who else has solved your problem? Go to the library. Books are packed with information and inspiration. Rewrite the problem. If the problem is “X,” change it to “Why?” Imagine the obvious solution.  Now, imagine its opposite. 171314151618 Break it down into smaller parts if your problem is overwhelming. (change “end global warming” to “get people to walk more” or “design a universal typeface” to “design six letters”). Make a word map.  Write down the problem on the middle of a piece of paper.  Write down every obvious solution  you can think of in order to clear your mind for something new. Think like a curator. Collect everything you know about the problem. Display your data and look for meaningful patterns. Think like an anthropologist. Observe people doing an activity related to your problem (using a product, completing a task, taking the bus, etc.) Ask people  what they like and don’t like.Diagram everything you can think of about the problem (context, history, similar problems, competing ideas, available resources, etc). 272829263031 Blue = process (How is the evaluation process going?). Drink tea.  A hot cup of tea can comfort and help refocus. Eat less food.  Digesting a big lunch consumes energy that your brain could be using to get ideas. Chew more gum. Research shows that chewing gum not only cleans your teeth but loosens up your mind and makes you smarter. Put all your ideas on index cards.  Compare them. Sort them. Rank them. Think about your idea  while falling asleep or waking up. Wear five hats.  Evaluate an idea from five different perspectives. White = information (What are the facts?). Red = emotion (How does the idea make you feel?). Yellow = optimism (What’s great about the idea?). Black = pessimism (What’s wrong with the idea?). Green = growth (What are alternatives to the idea?).<br>9 Look for solutions you admire.  Analyze why you admire them. 19 Ask people  what they wish for. 32 Sketch.  Make quick, simple diagrams of different ideas.<br>10 Think like an interior decorator.  Create a mood board with magazine clippings, fabric samples, snapshots, key words, etc. 20 Ask people  about their personal experiences. 33 Sketch in 3D.  Make models with cardboard and tape instead of pencil and paper.<br>11 Pin up your ideas somewhere and look at them as a group. 2122 Find a place to think where you won’t be distracted by other tasks.  Take a walk outside or take a shower. 34 Visualize the competition.  Make a map showing where your problem, product, client, or concept sits in relation to similar or competing problems or ideas.<br>23 Design a system or tool instead of an object or artifact. 35 Visualize the bigger picture. Make a diagram showing how your problem fits into larger systems. For example, a shopping bag relates to how people<br>brain  24 Compare and connect. Find metaphors for your problem. 36 shop, how bags are manufactured and shipped, and what happens to bags when people are finished with them. Empathize. Imagine yourself as the user, reader, or client.<br>37 Simplify. Explain your idea in a single sentence.<br>38 Set constraints. Cut down on brain clutter by limiting yourself to a particular<br>material, size, vocabulary, etc.<br>shopping 39 Recycle.  A bad solution for one problem could be a good solution for another.<br>40 Tips and Tricks for Getting in the Mood to Get Ideas 40 When you hit a dead end,  try again later.<br><!-- End of picture text -->
-
+1 Triangulate. Identify three sides of the problem, such as “audience,” “voice,” and “message.” Collect and organize ideas in these categories. 12 Apply thinking from another field  to your problem. (“How would a zoologist design a backpack?” “How would a chef choose a color palette?”) 25 Go shopping. Visit the mall or auto repair store for surprising inspiration.
+4235678 Make a cube.  Take an idea or problem and describe, compare, analyze (break down), associate, apply, and argue for and against it. If working in a team, assign a different side of the cube to each person. Think like a journalist.  Ask who, what, when, where, why. Make a word salad.  Write down every word you can think of that relates to the problem. Sort the words to discover patterns and ideas. Do a Google check.  Who else has solved your problem? Go to the library. Books are packed with information and inspiration. Rewrite the problem. If the problem is “X,” change it to “Why?” Imagine the obvious solution.  Now, imagine its opposite. 171314151618 Break it down into smaller parts if your problem is overwhelming. (change “end global warming” to “get people to walk more” or “design a universal typeface” to “design six letters”). Make a word map.  Write down the problem on the middle of a piece of paper.  Write down every obvious solution  you can think of in order to clear your mind for something new. Think like a curator. Collect everything you know about the problem. Display your data and look for meaningful patterns. Think like an anthropologist. Observe people doing an activity related to your problem (using a product, completing a task, taking the bus, etc.) Ask people  what they like and don’t like.Diagram everything you can think of about the problem (context, history, similar problems, competing ideas, available resources, etc). 272829263031 Blue = process (How is the evaluation process going?). Drink tea.  A hot cup of tea can comfort and help refocus. Eat less food.  Digesting a big lunch consumes energy that your brain could be using to get ideas. Chew more gum. Research shows that chewing gum not only cleans your teeth but loosens up your mind and makes you smarter. Put all your ideas on index cards.  Compare them. Sort them. Rank them. Think about your idea  while falling asleep or waking up. Wear five hats.  Evaluate an idea from five different perspectives. White = information (What are the facts?). Red = emotion (How does the idea make you feel?). Yellow = optimism (What’s great about the idea?). Black = pessimism (What’s wrong with the idea?). Green = growth (What are alternatives to the idea?).
+9 Look for solutions you admire.  Analyze why you admire them. 19 Ask people  what they wish for. 32 Sketch.  Make quick, simple diagrams of different ideas.
+10 Think like an interior decorator.  Create a mood board with magazine clippings, fabric samples, snapshots, key words, etc. 20 Ask people  about their personal experiences. 33 Sketch in 3D.  Make models with cardboard and tape instead of pencil and paper.
+11 Pin up your ideas somewhere and look at them as a group. 2122 Find a place to think where you won’t be distracted by other tasks.  Take a walk outside or take a shower. 34 Visualize the competition.  Make a map showing where your problem, product, client, or concept sits in relation to similar or competing problems or ideas.
+23 Design a system or tool instead of an object or artifact. 35 Visualize the bigger picture. Make a diagram showing how your problem fits into larger systems. For example, a shopping bag relates to how people
+brain  24 Compare and connect. Find metaphors for your problem. 36 shop, how bags are manufactured and shipped, and what happens to bags when people are finished with them. Empathize. Imagine yourself as the user, reader, or client.
+37 Simplify. Explain your idea in a single sentence.
+38 Set constraints. Cut down on brain clutter by limiting yourself to a particular
+material, size, vocabulary, etc.
+shopping 39 Recycle.  A bad solution for one problem could be a good solution for another.
+40 Tips and Tricks for Getting in the Mood to Get Ideas 40 When you hit a dead end,  try again later.
 Andy Mangold
 
 text | 147
@@ -3640,7 +3798,7 @@ text | 147
 
 <!-- Page 149 -->
 
-{ **GRID** }
+<!-- [Visual Plate / Page 149: no extractable text] -->
 
 <!-- Page 150 -->
 
@@ -3710,10 +3868,6 @@ the imperial family bible (next spread) Book, 1854. _In this unusual book struct
 
 <!-- Page 157 -->
 
-this page is for sale
-
-grid | 157
-
 THIS PAGE IS FOR SALE
 ee
 208% be
@@ -3728,8 +3882,6 @@ Bi Oa
 GRID | 157
 
 <!-- Page 158 -->
-
-158 | thinking with type
 
 eee
 158 | THINKING WITH TYPE
@@ -4408,9 +4560,7 @@ grid | 175
 
 ###### **golden section**
 
-<!-- Start of picture text -->
-a<br><!-- End of picture text -->
-
+a
 _b_
 
 No book about typography would be complete without a discussion of the _golden section_ , a ratio (relationship between two numbers) that has been used in Western art and architecture for more than two thousand years. The formula for the golden section is a : b = b : (a+b).
@@ -4427,9 +4577,45 @@ Some graphic designers are fascinated with the golden section and use it to crea
 
 a : b = b : (a+b)
 
-<!-- Start of picture text -->
-A grid can be simple or complex, specific or generic, tightly defined or  A grid can be simple or complex, specific or generic, tightly defined or<br>loosely interpreted. Typographic grids are all about control. They  loosely interpreted. Typographic grids are all about control. They<br>establish a system for arranging content within the space of page,  establish a system for arranging content within the space of page, screen,<br>screen, or built environment. Designed in response to the internal  or built environment. Designed in response to the internal pressures of<br>pressures of content (text, image, data) and the outer edge or frame  content (text, image, data) and the outer edge or frame (page, screen,<br>(page, screen, window), an effective grid is not a rigid formula but a  window), an effective grid is not a rigid formula but a flexible and<br>flexible and resilient structure, a skeleton that moves in concert with the  resilient structure, a skeleton that moves in concert with the muscular<br>muscular mass of content. Grids belong to the technological framework  mass of content. Grids belong to the technological framework of<br>of typography, from the concrete modularity of letterpress to the  typography, from the concrete modularity of letterpress to the ubiquitous<br>ubiquitous rulers, guides, and coordinate systems of graphics  rulers, guides, and coordinate systems of graphics applications.<br>applications. Although software generates illusions of smooth curves  Although software generates illusions of smooth curves and continuous<br>and continuous tones, every digital image or mark is constructed— tones, every digital image or mark is constructed—ultimately—from a<br>ultimately—from a grid of neatly bounded blocks. The ubiquitous  grid of neatly bounded blocks. The ubiquitous language of the gui<br>language of the gui (graphical user interface) creates a gridded space in  (graphical user interface) creates a gridded space in which windows<br>which windows overlay windows. In addition to their place in the  overlay windows. In addition to their place in the background of design<br>background of design production, grids have become explicit theoretical  production, grids have become explicit theoretical tools. Avant-garde<br>tools. Avant-garde designers in the 1910s and 1920s exposed the  designers in the 1910s and 1920s exposed the mechanical grid of<br>mechanical grid of letterpress, bringing it to the polemical surface of the  letterpress, bringing it to the polemical surface of the page. In<br>page. In Switzerland after World War II, graphic designers built a total  Switzerland after World War II, graphic designers built a total design<br>design methodology around the typographic grid, hoping to build from  methodology around the typographic grid, hoping to build from it a new<br>it a new and rational social order. The grid has evolved across centuries  and rational social order. The grid has evolved across centuries of<br>of typographic evolution. For graphic designers, grids are carefully  typographic evolution. For graphic designers, grids are carefully honed<br>honed intellectual devices, infused with ideology and ambition, and they  intellectual devices, infused with ideology and ambition, and they are the<br>are the inescapable mesh that filters, at some level of resolution, nearly  inescapable mesh that filters, at some level of resolution, nearly every<br>every system of writing and reproduction.  A grid can be simple or  system of writing and reproduction.  A grid can be simple or complex,<br>complex, specific or generic, tightly defined or loosely interpreted.  specific or generic, tightly defined or loosely interpreted. Typographic<br>Typographic grids are all about control. They establish a system for  grids are all about control. They establish a system for arranging content<br>arranging content within the space of page, screen, or built environment.  within the space of page, screen, or built environment. Designed in<br>Designed in response to the internal pressures of content (text, image,  response to the internal pressures of content (text, image, data) and the<br>data) and the outer edge or frame (page, screen, window), an effective  outer edge or frame (page, screen, window), an effective grid is not a<br>grid is not a rigid formula but a flexible and resilient structure, a  rigid formula but a flexible and resilient structure, a skeleton that moves<br>skeleton that moves in concert with the muscular mass of content. Grids  in concert with the muscular mass of content. Grids belong to the<br>belong to the technological framework of typography, from the concrete  technological framework of typography, from the concrete modularity of<br>modularity of letterpress to the ubiquitous rulers, guides, and coordinate  letterpress to the ubiquitous rulers, guides, and coordinate systems of<br>systems of graphics applications. Although software generates illusions  graphics applications. Although software generates illusions of smooth<br>of smooth curves and continuous tones, every digital image or mark is  curves and continuous tones, every digital image or mark is<br>constructed—ultimately—from a grid of neatly bounded blocks. The  constructed—ultimately—from a grid of neatly bounded blocks. The<br>ubiquitous language of the gui (graphical user interface) creates a  ubiquitous language of the gui (graphical user interface) creates a<br>gridded space in which windows overlay windows. In addition to their  gridded space in which windows overlay windows. In addition to their<br><!-- End of picture text -->
-
+A grid can be simple or complex, specific or generic, tightly defined or  A grid can be simple or complex, specific or generic, tightly defined or
+loosely interpreted. Typographic grids are all about control. They  loosely interpreted. Typographic grids are all about control. They
+establish a system for arranging content within the space of page,  establish a system for arranging content within the space of page, screen,
+screen, or built environment. Designed in response to the internal  or built environment. Designed in response to the internal pressures of
+pressures of content (text, image, data) and the outer edge or frame  content (text, image, data) and the outer edge or frame (page, screen,
+(page, screen, window), an effective grid is not a rigid formula but a  window), an effective grid is not a rigid formula but a flexible and
+flexible and resilient structure, a skeleton that moves in concert with the  resilient structure, a skeleton that moves in concert with the muscular
+muscular mass of content. Grids belong to the technological framework  mass of content. Grids belong to the technological framework of
+of typography, from the concrete modularity of letterpress to the  typography, from the concrete modularity of letterpress to the ubiquitous
+ubiquitous rulers, guides, and coordinate systems of graphics  rulers, guides, and coordinate systems of graphics applications.
+applications. Although software generates illusions of smooth curves  Although software generates illusions of smooth curves and continuous
+and continuous tones, every digital image or mark is constructed— tones, every digital image or mark is constructed—ultimately—from a
+ultimately—from a grid of neatly bounded blocks. The ubiquitous  grid of neatly bounded blocks. The ubiquitous language of the gui
+language of the gui (graphical user interface) creates a gridded space in  (graphical user interface) creates a gridded space in which windows
+which windows overlay windows. In addition to their place in the  overlay windows. In addition to their place in the background of design
+background of design production, grids have become explicit theoretical  production, grids have become explicit theoretical tools. Avant-garde
+tools. Avant-garde designers in the 1910s and 1920s exposed the  designers in the 1910s and 1920s exposed the mechanical grid of
+mechanical grid of letterpress, bringing it to the polemical surface of the  letterpress, bringing it to the polemical surface of the page. In
+page. In Switzerland after World War II, graphic designers built a total  Switzerland after World War II, graphic designers built a total design
+design methodology around the typographic grid, hoping to build from  methodology around the typographic grid, hoping to build from it a new
+it a new and rational social order. The grid has evolved across centuries  and rational social order. The grid has evolved across centuries of
+of typographic evolution. For graphic designers, grids are carefully  typographic evolution. For graphic designers, grids are carefully honed
+honed intellectual devices, infused with ideology and ambition, and they  intellectual devices, infused with ideology and ambition, and they are the
+are the inescapable mesh that filters, at some level of resolution, nearly  inescapable mesh that filters, at some level of resolution, nearly every
+every system of writing and reproduction.  A grid can be simple or  system of writing and reproduction.  A grid can be simple or complex,
+complex, specific or generic, tightly defined or loosely interpreted.  specific or generic, tightly defined or loosely interpreted. Typographic
+Typographic grids are all about control. They establish a system for  grids are all about control. They establish a system for arranging content
+arranging content within the space of page, screen, or built environment.  within the space of page, screen, or built environment. Designed in
+Designed in response to the internal pressures of content (text, image,  response to the internal pressures of content (text, image, data) and the
+data) and the outer edge or frame (page, screen, window), an effective  outer edge or frame (page, screen, window), an effective grid is not a
+grid is not a rigid formula but a flexible and resilient structure, a  rigid formula but a flexible and resilient structure, a skeleton that moves
+skeleton that moves in concert with the muscular mass of content. Grids  in concert with the muscular mass of content. Grids belong to the
+belong to the technological framework of typography, from the concrete  technological framework of typography, from the concrete modularity of
+modularity of letterpress to the ubiquitous rulers, guides, and coordinate  letterpress to the ubiquitous rulers, guides, and coordinate systems of
+systems of graphics applications. Although software generates illusions  graphics applications. Although software generates illusions of smooth
+of smooth curves and continuous tones, every digital image or mark is  curves and continuous tones, every digital image or mark is
+constructed—ultimately—from a grid of neatly bounded blocks. The  constructed—ultimately—from a grid of neatly bounded blocks. The
+ubiquitous language of the gui (graphical user interface) creates a  ubiquitous language of the gui (graphical user interface) creates a
+gridded space in which windows overlay windows. In addition to their  gridded space in which windows overlay windows. In addition to their
 _Golden rectangle of text on 8.5 x 11-inch page (U.S. standard)_
 
 _Golden rectangle of text on A4 page (European standard, 210 x 297 mm)_
@@ -4438,9 +4624,12 @@ _Commercial printers generally prefer to work with pages trimmed to even measure
 
 For a more detailed account of design and the golden section, see Kimberly Elam, _Geometry of Design_ (New York: Princeton Architectural Press, 2001). For an emphasis on applying the golden section to typography, see John Kane, _A Type Primer_ (London: Laurence King, 2002).
 
-<!-- Start of picture text -->
-logo global navigation<br>subcontent<br>local main<br>and<br>nav content<br>links<br><!-- End of picture text -->
-
+logo global navigation
+subcontent
+local main
+and
+nav content
+links
 _It may well be absurd to base a website on the golden section, but here, nonetheless, is a design for one. This wire frame diagram describes a webpage that is 500 x 809 pixels. The “golden screen” is then divided with squares and golden rectangles._
 
 grid | 177
@@ -4483,32 +4672,106 @@ grid | 179
 
 **multicolumn grid**
 
-<!-- Start of picture text -->
-Grid systems Grid systems<br>A grid can be simple or complex,  A grid can be simple or complex,  A grid can be simple or complex,  A grid can be simple or complex,  A grid can be simple or complex,<br>specific or generic, tightly defined  specific or generic, tightly defined  specific or generic, tightly defined  specific or generic, tightly defined  specific or generic, tightly defined<br>or loosely interpreted.  or loosely interpreted. Typographic  or loosely interpreted.  or loosely interpreted.  or loosely interpreted.<br>Typographic grids are all about  grids are all about control. They  Typographic grids are all about  Typographic grids are all about  Typographic grids are all about<br>control. They establish a system  establish a system for arranging  control. They establish a system  control. They establish a system  control. They establish a system<br>for arranging content within the  content within the space of page,  for arranging content within the  for arranging content within the  for arranging content within the<br>space of page, screen, or built  screen, or built environment.  space of page, screen, or built  space of page, screen, or built  space of page, screen, or built<br>environment. Designed in  Designed in response to the  environment. Designed in  environment. Designed in  environment. Designed in<br>response to the internal pressures  internal pressures of content (text,  response to the internal pressures  response to the internal pressures  response to the internal<br>of content (text, image, data) and  image, data) and the outer edge or  of content (text, image, data) and  of content (text, image, data) and  pressures of content (text, image,<br>The typographic grid is a proportional regulator for composition, tables, pictures, etc. It is a formal programme to accommodate x unknown items. The typographic grid is a proportional regulator for composition, tables, pictures, etc. It is a formal programme to  the outer edge or frame (page, screen, window), an effective grid is not a rigid formula but a flexible and resilient structure, a skeleton that moves in concert with the muscular mass of  frame (page, screen, window), an effective grid is not a rigid formula but a flexible and resilient structure, a skeleton that moves in concert with the muscular mass of content. Grids belong to the  the outer edge or frame (page, screen, window), an effective grid is not a rigid formula but a flexible and resilient structure, a skeleton that moves in concert with the muscular mass of  the outer edge or frame (page, screen, window), an effective grid is not a rigid formula but a flexible and resilient structure, a skeleton that moves in concert with the muscular mass of  data) and the outer edge or frame (page, screen, window), an effective grid is not a rigid formula but a flexible and resilient structure, a skeleton that moves in concert with the<br>accommodate x unknown items. content. Grids belong to the  technological framework of  content. Grids belong to the  content. Grids belong to the  muscular mass of content. Grids<br>technological framework of  typography, from the concrete  technological framework of  technological framework of  belong to the technological<br>typography, from the concrete  modularity of letterpress to the  typography, from the concrete  typography, from the concrete  framework of typography, from<br>modularity of letterpress to the  ubiquitous rulers, guides, and  modularity of letterpress to the  modularity of letterpress to the  the concrete modularity of<br>ubiquitous rulers, guides, and  coordinate systems of graphics  ubiquitous rulers, guides, and  ubiquitous rulers, guides, and  letterpress to the ubiquitous<br>coordinate systems of graphics  applications. Although software  coordinate systems of graphics  coordinate systems of graphics  rulers, guides, and coordinate<br>applications. Although software  generates illusions of smooth  applications. Although software  applications. Although software  systems of graphics applications.<br>generates illusions of smooth  curves and continuous tones, every  generates illusions of smooth  generates illusions of smooth  Although software generates<br>curves and continuous tones,  digital image or mark is  curves and continuous tones,  curves and continuous tones,  illusions of smooth curves and<br>every digital image or mark is  constructed—ultimately—from a  every digital image or mark is  every digital image or mark is  continuous tones, every digital<br>constructed—ultimately—from a  grid of neatly bounded blocks. The  constructed—ultimately—from a  constructed—ultimately—from a  image or mark is constructed—<br>grid of neatly bounded blocks.  ubiquitous language of the gui  grid of neatly bounded blocks.  grid of neatly bounded blocks.  ultimately—from a grid of neatly<br>The ubiquitous language of the  (graphical user interface) creates a  The ubiquitous language of the  The ubiquitous language of the  bounded blocks. The ubiquitous<br>gui (graphical user interface)  gridded space in which windows<br>creates a gridded space in which windows overlay windows. In  overlay windows. In addition to their place in the background of  The typographic grid is a proportional regulator for composition, tables,<br>addition to their place in the background of design production, grids have become explicit theoretical tools. Avant-garde  design production, grids have become explicit theoretical tools. Avant-garde designers in the 1910s and 1920s exposed the mechanical  pictures, etc. It is a formal programme to accommodate x unknown items. The typographic grid is a proportional regulator for composition, tables, pictures, etc. It is a formal programme<br>designers in the 1910s and 1920s  grid of letterpress, bringing it to  to accommodate x unknown items.<br>exposed the mechanical grid of  the polemical surface of the page.<br>letterpress, bringing it to the  In Switzerland after World War II,<br>polemical surface of the page. In  graphic designers built a total<br>There are numerous ways to use a basic column  In this variation, images and text share<br>grid. Here, one column has been reserved for  column space.<br>images and captions, and the others for text.<br><!-- End of picture text -->
-
+Grid systems Grid systems
+A grid can be simple or complex,  A grid can be simple or complex,  A grid can be simple or complex,  A grid can be simple or complex,  A grid can be simple or complex,
+specific or generic, tightly defined  specific or generic, tightly defined  specific or generic, tightly defined  specific or generic, tightly defined  specific or generic, tightly defined
+or loosely interpreted.  or loosely interpreted. Typographic  or loosely interpreted.  or loosely interpreted.  or loosely interpreted.
+Typographic grids are all about  grids are all about control. They  Typographic grids are all about  Typographic grids are all about  Typographic grids are all about
+control. They establish a system  establish a system for arranging  control. They establish a system  control. They establish a system  control. They establish a system
+for arranging content within the  content within the space of page,  for arranging content within the  for arranging content within the  for arranging content within the
+space of page, screen, or built  screen, or built environment.  space of page, screen, or built  space of page, screen, or built  space of page, screen, or built
+environment. Designed in  Designed in response to the  environment. Designed in  environment. Designed in  environment. Designed in
+response to the internal pressures  internal pressures of content (text,  response to the internal pressures  response to the internal pressures  response to the internal
+of content (text, image, data) and  image, data) and the outer edge or  of content (text, image, data) and  of content (text, image, data) and  pressures of content (text, image,
+The typographic grid is a proportional regulator for composition, tables, pictures, etc. It is a formal programme to accommodate x unknown items. The typographic grid is a proportional regulator for composition, tables, pictures, etc. It is a formal programme to  the outer edge or frame (page, screen, window), an effective grid is not a rigid formula but a flexible and resilient structure, a skeleton that moves in concert with the muscular mass of  frame (page, screen, window), an effective grid is not a rigid formula but a flexible and resilient structure, a skeleton that moves in concert with the muscular mass of content. Grids belong to the  the outer edge or frame (page, screen, window), an effective grid is not a rigid formula but a flexible and resilient structure, a skeleton that moves in concert with the muscular mass of  the outer edge or frame (page, screen, window), an effective grid is not a rigid formula but a flexible and resilient structure, a skeleton that moves in concert with the muscular mass of  data) and the outer edge or frame (page, screen, window), an effective grid is not a rigid formula but a flexible and resilient structure, a skeleton that moves in concert with the
+accommodate x unknown items. content. Grids belong to the  technological framework of  content. Grids belong to the  content. Grids belong to the  muscular mass of content. Grids
+technological framework of  typography, from the concrete  technological framework of  technological framework of  belong to the technological
+typography, from the concrete  modularity of letterpress to the  typography, from the concrete  typography, from the concrete  framework of typography, from
+modularity of letterpress to the  ubiquitous rulers, guides, and  modularity of letterpress to the  modularity of letterpress to the  the concrete modularity of
+ubiquitous rulers, guides, and  coordinate systems of graphics  ubiquitous rulers, guides, and  ubiquitous rulers, guides, and  letterpress to the ubiquitous
+coordinate systems of graphics  applications. Although software  coordinate systems of graphics  coordinate systems of graphics  rulers, guides, and coordinate
+applications. Although software  generates illusions of smooth  applications. Although software  applications. Although software  systems of graphics applications.
+generates illusions of smooth  curves and continuous tones, every  generates illusions of smooth  generates illusions of smooth  Although software generates
+curves and continuous tones,  digital image or mark is  curves and continuous tones,  curves and continuous tones,  illusions of smooth curves and
+every digital image or mark is  constructed—ultimately—from a  every digital image or mark is  every digital image or mark is  continuous tones, every digital
+constructed—ultimately—from a  grid of neatly bounded blocks. The  constructed—ultimately—from a  constructed—ultimately—from a  image or mark is constructed—
+grid of neatly bounded blocks.  ubiquitous language of the gui  grid of neatly bounded blocks.  grid of neatly bounded blocks.  ultimately—from a grid of neatly
+The ubiquitous language of the  (graphical user interface) creates a  The ubiquitous language of the  The ubiquitous language of the  bounded blocks. The ubiquitous
+gui (graphical user interface)  gridded space in which windows
+creates a gridded space in which windows overlay windows. In  overlay windows. In addition to their place in the background of  The typographic grid is a proportional regulator for composition, tables,
+addition to their place in the background of design production, grids have become explicit theoretical tools. Avant-garde  design production, grids have become explicit theoretical tools. Avant-garde designers in the 1910s and 1920s exposed the mechanical  pictures, etc. It is a formal programme to accommodate x unknown items. The typographic grid is a proportional regulator for composition, tables, pictures, etc. It is a formal programme
+designers in the 1910s and 1920s  grid of letterpress, bringing it to  to accommodate x unknown items.
+exposed the mechanical grid of  the polemical surface of the page.
+letterpress, bringing it to the  In Switzerland after World War II,
+polemical surface of the page. In  graphic designers built a total
+There are numerous ways to use a basic column  In this variation, images and text share
+grid. Here, one column has been reserved for  column space.
+images and captions, and the others for text.
 While single-column grids work well for simple documents, multicolumn grids provide flexible formats for publications that have a complex hierarchy or that integrate text and illustrations. The more columns you create, the more flexible your grid becomes.
 
 You can use the grid to articulate the hierarchy of the publication by creating zones for different kinds of content. A text or image can occupy a single column or it can span several. Not all the space has to be filled.
 
-<!-- Start of picture text -->
-Grid systems A grid can be simple or complex, specific or generic, tightly defined or loosely interpreted. Typographic grids are all about control. They  Elements<br>establish a system for arranging content within the space of page,<br>screen, or built environment. Designed in response to the internal<br>pressures of content (text, image, data) and the outer edge or frame (page, screen, window), an effective grid is not a rigid formula but a flexible and resilient structure, a skeleton that moves in concert with the muscular mass of content. Grids belong to the technological framework  of varying width are<br>of typography, from the concrete modularity of letterpress to the<br>ubiquitous rulers, guides, and coordinate systems of graphics applications. Although software generates illusions of smooth curves  staggered<br>and continuous tones, every digital image or mark is constructed—<br>The typographic grid is a proportional regulator for composition, tables, pictures, etc. It is a formal programme to accommodate x unknown items.The typographic grid is a proportional regulator for composition, tables, pictures, etc. It is a formal programme to accommodate x unknown items. ultimately—from a grid of neatly bounded blocks. The ubiquitous language of the gui (graphical user interface) creates a gridded space in which windows overlay windows. In addition to their place in the background of design production, grids have become explicit theoretical tools. Avant-garde designers in the 1910s and 1920s exposed the  within the structure of<br>mechanical grid of letterpress, bringing it to the polemical surface of the<br>page. In Switzerland after World War II, graphic designers built a total  the grid.<br>design methodology around the typographic grid, hoping to build from<br>it a new and rational social order. The grid has evolved across centuries<br>of typographic evolution. For graphic designers, grids are carefully<br>honed intellectual devices, infused with ideology and ambition, and they are the inescapable mesh that filters, at some level of resolution, nearly<br>every system of writing and reproduction.  A grid can be simple or complex, specific or generic, tightly defined or loosely interpreted.<br>Typographic grids are all about control. They establish a system for<br>arranging content within the space of page, screen, or built<br>environment. Designed in response to the internal pressures of content<br>The typographic grid is a proportional regulator for composition, tables, pictures, etc. It is a formal programme to accommodate x unknown items.The typographic grid is a proportional regulator for composition, tables, pictures, etc. It is a formal programme to accommodate x unknown items.<br><!-- End of picture text -->
-
+Grid systems A grid can be simple or complex, specific or generic, tightly defined or loosely interpreted. Typographic grids are all about control. They  Elements
+establish a system for arranging content within the space of page,
+screen, or built environment. Designed in response to the internal
+pressures of content (text, image, data) and the outer edge or frame (page, screen, window), an effective grid is not a rigid formula but a flexible and resilient structure, a skeleton that moves in concert with the muscular mass of content. Grids belong to the technological framework  of varying width are
+of typography, from the concrete modularity of letterpress to the
+ubiquitous rulers, guides, and coordinate systems of graphics applications. Although software generates illusions of smooth curves  staggered
+and continuous tones, every digital image or mark is constructed—
+The typographic grid is a proportional regulator for composition, tables, pictures, etc. It is a formal programme to accommodate x unknown items.The typographic grid is a proportional regulator for composition, tables, pictures, etc. It is a formal programme to accommodate x unknown items. ultimately—from a grid of neatly bounded blocks. The ubiquitous language of the gui (graphical user interface) creates a gridded space in which windows overlay windows. In addition to their place in the background of design production, grids have become explicit theoretical tools. Avant-garde designers in the 1910s and 1920s exposed the  within the structure of
+mechanical grid of letterpress, bringing it to the polemical surface of the
+page. In Switzerland after World War II, graphic designers built a total  the grid.
+design methodology around the typographic grid, hoping to build from
+it a new and rational social order. The grid has evolved across centuries
+of typographic evolution. For graphic designers, grids are carefully
+honed intellectual devices, infused with ideology and ambition, and they are the inescapable mesh that filters, at some level of resolution, nearly
+every system of writing and reproduction.  A grid can be simple or complex, specific or generic, tightly defined or loosely interpreted.
+Typographic grids are all about control. They establish a system for
+arranging content within the space of page, screen, or built
+environment. Designed in response to the internal pressures of content
+The typographic grid is a proportional regulator for composition, tables, pictures, etc. It is a formal programme to accommodate x unknown items.The typographic grid is a proportional regulator for composition, tables, pictures, etc. It is a formal programme to accommodate x unknown items.
 180 | thinking with type
 
 <!-- Page 181 -->
 
 a horizon stretches across the page
 
-<!-- Start of picture text -->
-Grid systems<br>The typographic grid is a proportional<br>regulator for composition, tables,<br>pictures, etc. It is a formal programme<br>to accommodate x unknown items.<br>The typographic grid is a proportional  A grid can be simple or complex, specific or generic, tightly defined or  The typographic grid is a proportional  A grid can be simple or complex, specif i c or generic, tightly def i ned or<br>regulator for composition, tables, pictures, etc. It is a formal programme to accommodate x unknown items. The typographic grid is a proportional  loosely interpreted. Typographic grids are all about control. They establish a system for arranging content within the space of page, screen, or built environment. Designed in response to the internal  regulator for composition, tables, pictures, etc. It is a formal programme to accommodate x unknown items. The typographic grid is a proportional  loosely interpreted. Typographic grids are all about control. They establish a system for arranging content within the space of page, screen, or built environment. Designed in response to the internal<br>regulator for composition, tables,  pressures of content (text, image, data) and the outer edge or frame  regulator for composition, tables,  pressures of content (text, image, data) and the outer edge or frame<br>pictures, etc. It is a formal programme to accommodate x unknown items. (page, screen, window), an effective grid is not a rigid formula but a flexible and resilient structure, a skeleton that moves in concert with  pictures, etc. It is a formal programme to accommodate x unknown items. (page, screen, window), an effective grid is not a rigid formula but a flexible and resilient structure, a skeleton that moves in concert with<br>the muscular mass of content. Grids belong to the technological  the muscular mass of content. Grids belong to the technological<br>framework of typography, from the concrete modularity of letterpress to the ubiquitous rulers, guides, and coordinate systems of graphics applications. Although software generates illusions of smooth curves  The typographic grid is a proportional regulator for composition, tables, pictures, etc. It is a formal programme to accommodate x unknown items.  framework of typography, from the concrete modularity of letterpress to the ubiquitous rulers, guides, and coordinate systems of graphics applications. Although software generates illusions of smooth curves<br>and continuous tones, every digital image or mark is constructed— The typographic grid is a proportional  and continuous tones, every digital image or mark is constructed—<br>ultimately—from a grid of neatly bounded blocks. The ubiquitous language of the gui (graphical user interface) creates a gridded space in which windows overlay windows. In addition to their place in the  regulator for composition, tables, pictures, etc. It is a formal programme to accommodate x unknown items. ultimately—from a grid of neatly bounded blocks. The ubiquitous language of the gui (graphical user interface) creates a gridded space in which windows overlay windows. In addition to their place in the<br>background of design production, grids have become explicit theoretical  background of design production, grids have become explicit theoretical<br>tools. Avant-garde designers in the 1910s and 1920s exposed the  tools. Avant-garde designers in the 1910s and 1920s exposed the<br>mechanical grid of letterpress, bringing it to the polemical surface of  mechanical grid of letterpress, bringing it to the polemical surface of<br>the page. In Switzerland after World War II, graphic designers built a  the page. In Switzerland after World War II, graphic designers built a<br>total design methodology around the typographic grid, hoping to build  total design methodology around the typographic grid, hoping to build<br>from it a new and rational social order. The grid has evolved across  from it a new and rational social order. The grid has evolved across<br>centuries of typographic evolution. For graphic designers, grids are  centuries of typographic evolution. For graphic designers, grids are<br>carefully honed intellectual devices, infused with ideology and  carefully honed intellectual devices, infused with ideology and<br>ambition, and they are the inescapable mesh that filters, at some level  ambition, and they are the inescapable mesh that filters, at some level<br>of resolution, nearly every system of writing and reproduction.  A grid  of resolution, nearly every system of writing and reproduction.  A grid<br>can be simple or complex, specific or generic, tightly defined or loosely  can be simple or complex, specific or generic, tightly defined or loosely<br>interpreted. Typographic grids are all about control. They establish a  interpreted. Typographic grids are all about control. They establish a<br>system for arranging content within the space of page, screen, or built  system for arranging content within the space of page, screen, or built<br>environment. Designed in response to the internal pressures of content  environment. Designed in response to the internal pressures of content<br>(text, image, data) and the outer edge or frame (page, screen, window),  (text, image, data) and the outer edge or frame (page, screen, window),<br>an effective grid is not a rigid formula but a flexible and resilient  an effective grid is not a rigid formula but a flexible and resilient<br><!-- End of picture text -->
-
+Grid systems
+The typographic grid is a proportional
+regulator for composition, tables,
+pictures, etc. It is a formal programme
+to accommodate x unknown items.
+The typographic grid is a proportional  A grid can be simple or complex, specific or generic, tightly defined or  The typographic grid is a proportional  A grid can be simple or complex, specif i c or generic, tightly def i ned or
+regulator for composition, tables, pictures, etc. It is a formal programme to accommodate x unknown items. The typographic grid is a proportional  loosely interpreted. Typographic grids are all about control. They establish a system for arranging content within the space of page, screen, or built environment. Designed in response to the internal  regulator for composition, tables, pictures, etc. It is a formal programme to accommodate x unknown items. The typographic grid is a proportional  loosely interpreted. Typographic grids are all about control. They establish a system for arranging content within the space of page, screen, or built environment. Designed in response to the internal
+regulator for composition, tables,  pressures of content (text, image, data) and the outer edge or frame  regulator for composition, tables,  pressures of content (text, image, data) and the outer edge or frame
+pictures, etc. It is a formal programme to accommodate x unknown items. (page, screen, window), an effective grid is not a rigid formula but a flexible and resilient structure, a skeleton that moves in concert with  pictures, etc. It is a formal programme to accommodate x unknown items. (page, screen, window), an effective grid is not a rigid formula but a flexible and resilient structure, a skeleton that moves in concert with
+the muscular mass of content. Grids belong to the technological  the muscular mass of content. Grids belong to the technological
+framework of typography, from the concrete modularity of letterpress to the ubiquitous rulers, guides, and coordinate systems of graphics applications. Although software generates illusions of smooth curves  The typographic grid is a proportional regulator for composition, tables, pictures, etc. It is a formal programme to accommodate x unknown items.  framework of typography, from the concrete modularity of letterpress to the ubiquitous rulers, guides, and coordinate systems of graphics applications. Although software generates illusions of smooth curves
+and continuous tones, every digital image or mark is constructed— The typographic grid is a proportional  and continuous tones, every digital image or mark is constructed—
+ultimately—from a grid of neatly bounded blocks. The ubiquitous language of the gui (graphical user interface) creates a gridded space in which windows overlay windows. In addition to their place in the  regulator for composition, tables, pictures, etc. It is a formal programme to accommodate x unknown items. ultimately—from a grid of neatly bounded blocks. The ubiquitous language of the gui (graphical user interface) creates a gridded space in which windows overlay windows. In addition to their place in the
+background of design production, grids have become explicit theoretical  background of design production, grids have become explicit theoretical
+tools. Avant-garde designers in the 1910s and 1920s exposed the  tools. Avant-garde designers in the 1910s and 1920s exposed the
+mechanical grid of letterpress, bringing it to the polemical surface of  mechanical grid of letterpress, bringing it to the polemical surface of
+the page. In Switzerland after World War II, graphic designers built a  the page. In Switzerland after World War II, graphic designers built a
+total design methodology around the typographic grid, hoping to build  total design methodology around the typographic grid, hoping to build
+from it a new and rational social order. The grid has evolved across  from it a new and rational social order. The grid has evolved across
+centuries of typographic evolution. For graphic designers, grids are  centuries of typographic evolution. For graphic designers, grids are
+carefully honed intellectual devices, infused with ideology and  carefully honed intellectual devices, infused with ideology and
+ambition, and they are the inescapable mesh that filters, at some level  ambition, and they are the inescapable mesh that filters, at some level
+of resolution, nearly every system of writing and reproduction.  A grid  of resolution, nearly every system of writing and reproduction.  A grid
+can be simple or complex, specific or generic, tightly defined or loosely  can be simple or complex, specific or generic, tightly defined or loosely
+interpreted. Typographic grids are all about control. They establish a  interpreted. Typographic grids are all about control. They establish a
+system for arranging content within the space of page, screen, or built  system for arranging content within the space of page, screen, or built
+environment. Designed in response to the internal pressures of content  environment. Designed in response to the internal pressures of content
+(text, image, data) and the outer edge or frame (page, screen, window),  (text, image, data) and the outer edge or frame (page, screen, window),
+an effective grid is not a rigid formula but a flexible and resilient  an effective grid is not a rigid formula but a flexible and resilient
 _A horizontal band divides a text zone from an image zone. Elements gravitate toward this line, which provides an internal structure for the page._
 
 hang line In addition to creating vertical zones with the columns of the grid, you can also divide the page horizontally. For example, an area across the top can be reserved for images and captions, and body text can “hang” from a common line. In architecture, a horizontal reference point like this is known as a _datum_ .
 
-<!-- Start of picture text -->
-Grid systems<br>The typographic grid is a proportional regulator for composition, tables, pictures, etc. It is a formal programme to accommodate x items.<br>The typographic grid is a  proportional regulator for composition, tables, pictures, etc. It is a formal programme to accommodate x unknown items. The typographic grid is a proportional regulator for composition, tables, pictures, etc. It is a formal programme to accommodate x unknown items. A grid can be simple or complex, specific or generic, tightly defined or loosely interpreted. Typographic grids are all about control. They establish a system for arranging content within the space of page, screen, or built environment. Designed in response to the internal pressures of content (text, image, data) and the outer edge or frame (page, screen, window), an effective grid is not a rigid formula but a flexible and resilient structure, a skeleton that moves in concert with the muscular mass of content. Grids belong to the technological framework of typography, from the concrete modularity of letterpress to the ubiquitous rulers, guides, and coordinate systems of graphics applications. Although software generates illusions of smooth curves and  continuous tones, every  A grid can be simple or complex, specific or generic, tightly defined or loosely interpreted. Typographic grids are all about control. They establish a system for arranging content within the space of page, screen, or built environment. Designed in response to the internal pressures of content (text, image, data) and the outer edge or frame (page, screen, window), an effective grid is not a rigid formula but a flexible and resilient structure, a skeleton that moves in concert with the muscular mass of content. Grids belong to the technological framework of typography, from the concrete modularity of letterpress to the ubiquitous rulers, guides, and coordinate systems of graphics  A grid can be simple or complex, specific or generic, tightly defined or loosely interpreted. Typographic grids are all about control. They establish a system for arranging content within the space of page, screen, or built environment. Designed in response to the internal pressures of content (text, image, data) and the outer edge or frame (page, screen, window), an effective grid is not a rigid formula but a flexible and resilient structure, a skeleton that moves in concert with the muscular mass of content. Grids belong to the technological framework of typography, from the concrete modularity of letterpress to the ubiquitous rulers, guides, and coordinate systems of graphics applications. Although  A grid can be simple or complex, specific or generic, tightly defined or loosely interpreted. Typographic grids are all about control. They establish a system for arranging content within the space of page, screen, or built environment. Designed in response to the internal pressures of content (text, image, data) and the outer edge or frame (page, screen, window), an effective grid is not a rigid formula but a flexible and resilient structure, a skeleton that moves in concert with the muscular mass of content. Grids belong to the technological framework of typography, from the concrete modularity of letterpress to the ubiquitous rulers, guides, and coordinate systems of graphics applications. Although software generates illusions of smooth curves and  continuous tones, every  A grid can be simple or complex, specific or generic, tightly defined or loosely interpreted. Typographic grids are all about control. They establish a system for arranging content within the space of page, screen, or built environment. Designed in response to the internal pressures of content (text, image, data) and the outer edge or frame (page, screen, window), an effective grid is not a rigid formula but a flexible and resilient structure, a skeleton that moves in concert with the muscular mass of content. Grids belong to the technological framework of typography, from the concrete modularity of letterpress to the ubiquitous rulers, guides, and coordinate<br><!-- End of picture text -->
-
+Grid systems
+The typographic grid is a proportional regulator for composition, tables, pictures, etc. It is a formal programme to accommodate x items.
+The typographic grid is a  proportional regulator for composition, tables, pictures, etc. It is a formal programme to accommodate x unknown items. The typographic grid is a proportional regulator for composition, tables, pictures, etc. It is a formal programme to accommodate x unknown items. A grid can be simple or complex, specific or generic, tightly defined or loosely interpreted. Typographic grids are all about control. They establish a system for arranging content within the space of page, screen, or built environment. Designed in response to the internal pressures of content (text, image, data) and the outer edge or frame (page, screen, window), an effective grid is not a rigid formula but a flexible and resilient structure, a skeleton that moves in concert with the muscular mass of content. Grids belong to the technological framework of typography, from the concrete modularity of letterpress to the ubiquitous rulers, guides, and coordinate systems of graphics applications. Although software generates illusions of smooth curves and  continuous tones, every  A grid can be simple or complex, specific or generic, tightly defined or loosely interpreted. Typographic grids are all about control. They establish a system for arranging content within the space of page, screen, or built environment. Designed in response to the internal pressures of content (text, image, data) and the outer edge or frame (page, screen, window), an effective grid is not a rigid formula but a flexible and resilient structure, a skeleton that moves in concert with the muscular mass of content. Grids belong to the technological framework of typography, from the concrete modularity of letterpress to the ubiquitous rulers, guides, and coordinate systems of graphics  A grid can be simple or complex, specific or generic, tightly defined or loosely interpreted. Typographic grids are all about control. They establish a system for arranging content within the space of page, screen, or built environment. Designed in response to the internal pressures of content (text, image, data) and the outer edge or frame (page, screen, window), an effective grid is not a rigid formula but a flexible and resilient structure, a skeleton that moves in concert with the muscular mass of content. Grids belong to the technological framework of typography, from the concrete modularity of letterpress to the ubiquitous rulers, guides, and coordinate systems of graphics applications. Although  A grid can be simple or complex, specific or generic, tightly defined or loosely interpreted. Typographic grids are all about control. They establish a system for arranging content within the space of page, screen, or built environment. Designed in response to the internal pressures of content (text, image, data) and the outer edge or frame (page, screen, window), an effective grid is not a rigid formula but a flexible and resilient structure, a skeleton that moves in concert with the muscular mass of content. Grids belong to the technological framework of typography, from the concrete modularity of letterpress to the ubiquitous rulers, guides, and coordinate systems of graphics applications. Although software generates illusions of smooth curves and  continuous tones, every  A grid can be simple or complex, specific or generic, tightly defined or loosely interpreted. Typographic grids are all about control. They establish a system for arranging content within the space of page, screen, or built environment. Designed in response to the internal pressures of content (text, image, data) and the outer edge or frame (page, screen, window), an effective grid is not a rigid formula but a flexible and resilient structure, a skeleton that moves in concert with the muscular mass of content. Grids belong to the technological framework of typography, from the concrete modularity of letterpress to the ubiquitous rulers, guides, and coordinate
 _Columns of text hang from a datum, falling downward with an uneven rag across the bottom._
 
 grid | 181
@@ -4874,9 +5137,31 @@ designing programs Grid diagram, 1963 (redrawn). Designer: Karl Gerstner. Publis
 
 dividing the page into vertical and horizontal units
 
-<!-- Start of picture text -->
-Grid systems Grid systems<br>A grid can be simple or complex, specific or generic, tightly defined or  A grid can be simple or complex, specific or  A grid can be simple or complex, specific or<br>loosely interpreted. Typographic grids are all about control. They establish   generic, tightly defined or loosely interpreted.  generic, tightly defined or loosely interpreted.<br>a system for arranging content within the space of page, screen, or built  Typographic grids are all about control. They  Typographic grids are all about control. They<br>environment. Designed in response to the internal pressures of content  establish a system for arranging content within  establish a system for arranging content within<br>(text, image, data) and the outer edge or frame (page, screen, window),   the space of page, screen, or built environment.  the space of page, screen, or built environment.<br>an effective grid is not a rigid formula but a flexible and resilient structure,  Designed in response to the internal pressures  Designed in response to the internal pressures<br>a skeleton that moves in concert with the muscular mass of content. Grids  of content (text, image, data) and the outer edge  of content (text, image, data) and the outer edge<br>belong to the technological framework of typography, from the concrete  or frame (page, screen, window), an effective  or frame (page, screen, window), an effective<br>modularity of letterpress to the ubiquitous rulers, guides, and coordinate  grid is not a rigid formula but a flexible and  grid is not a rigid formula but a flexible and<br>systems of graphics applications. Although software generates illusions   resilient structure, a skeleton that moves in  resilient structure, a skeleton that moves in<br>of smooth curves and continuous tones, every digital image or mark is  concert with the muscular mass of content.  concert with the muscular mass of content.<br>constructed—ultimately—from a grid of neatly bounded blocks. The  Grids belong to the technological framework of  Grids belong to the technological framework of<br>ubiquitous language of the gui (graphical user interface) creates a gridded  typography, from the concrete modularity of  typography, from the concrete modularity of<br>space in which windows overlay windows. In addition to their place in the  letterpress to the ubiquitous rulers, guides, and  letterpress to the ubiquitous rulers, guides, and<br>background of design production, grids have become explicit theoretical  coordinate systems of graphics applications.  coordinate systems of graphics applications.<br>tools. Avant-garde designers in the 1910s and 1920s exposed the grid of  Although software generates illusions of smooth  Although software generates illusions of<br>letterpress, bringing it to the polemical surface of the page. In Switzerland  curves and continuous tones, every digital image  smooth curves and continuous tones, every<br>after World War II, graphic designers built a total design methodology  or mark is constructed—ultimately—from a grid  digital image or mark is constructed—<br>around the typographic grid, hoping to build from it a new and rational  of neatly bounded blocks. The ubiquitous  ultimately—from a grid of neatly bounded<br>social order. The grid has evolved across centuries of typographic evolution.  language of the gui (graphical user interface)  blocks. The ubiquitous language of the gui<br>For graphic designers, grids are carefully honed intellectual devices,  creates a gridded space in which windows  (graphical user interface) creates a gridded<br>infused with ideology and ambition, and they are the inescapable mesh that  overlay windows. In addition to their place in  space in which windows overlay windows. In<br>filters, at some level of resolution, nearly every system of writing and  the background of design production, grids have  addition to their place in the background of<br>The typographic grid is a proportional regulator for composition, tables, pictures, etc. It is a formal programme to accommodate x unknown items.The typographic grid is a proportional regulator for composition, tables, pictures, etc. It is a formal programme to accommodate x unknown items. The typographic grid is a proportional regulator for composition, tables, pictures, etc. It is a formal programme to accommodate x unknown items.The typographic grid is a proportional regulator for composition, tables, pictures, etc. It is a formal programme to accommodate x unknown items. The typographic grid is a proportional regulator for composition, tables, pictures, etc. It is a formal programme to accommodate x unknown items.The typographic grid is a proportional regulator for composition, tables, pictures, etc. It is a formal programme to accommodate x unknown items. The typographic grid is a proportional regulator for composition, tables, pictures, etc. It is a formal programme to accommodate x unknown items.The typographic grid is a proportional regulator for composition, tables, pictures, etc. It is a formal programme to accommodate x unknown items. The typographic grid is a proportional regulator for composition, tables, pictures, etc. It is a formal programme to accommodate x unknown items.The typographic grid is a proportional regulator for composition, tables, pictures, etc. It is a formal programme to accommodate x unknown items.design production, grids have become exThe typographic grid is a proportional regulator for composition, tables, pictures, etc. It is a formal programme to accommodate x unknown items.The typographic grid is a proportional regulator for composition, tables, pictures, etc. It is a formal programme to accommodate x unknown items. plicit<br><!-- End of picture text -->
-
+Grid systems Grid systems
+A grid can be simple or complex, specific or generic, tightly defined or  A grid can be simple or complex, specific or  A grid can be simple or complex, specific or
+loosely interpreted. Typographic grids are all about control. They establish   generic, tightly defined or loosely interpreted.  generic, tightly defined or loosely interpreted.
+a system for arranging content within the space of page, screen, or built  Typographic grids are all about control. They  Typographic grids are all about control. They
+environment. Designed in response to the internal pressures of content  establish a system for arranging content within  establish a system for arranging content within
+(text, image, data) and the outer edge or frame (page, screen, window),   the space of page, screen, or built environment.  the space of page, screen, or built environment.
+an effective grid is not a rigid formula but a flexible and resilient structure,  Designed in response to the internal pressures  Designed in response to the internal pressures
+a skeleton that moves in concert with the muscular mass of content. Grids  of content (text, image, data) and the outer edge  of content (text, image, data) and the outer edge
+belong to the technological framework of typography, from the concrete  or frame (page, screen, window), an effective  or frame (page, screen, window), an effective
+modularity of letterpress to the ubiquitous rulers, guides, and coordinate  grid is not a rigid formula but a flexible and  grid is not a rigid formula but a flexible and
+systems of graphics applications. Although software generates illusions   resilient structure, a skeleton that moves in  resilient structure, a skeleton that moves in
+of smooth curves and continuous tones, every digital image or mark is  concert with the muscular mass of content.  concert with the muscular mass of content.
+constructed—ultimately—from a grid of neatly bounded blocks. The  Grids belong to the technological framework of  Grids belong to the technological framework of
+ubiquitous language of the gui (graphical user interface) creates a gridded  typography, from the concrete modularity of  typography, from the concrete modularity of
+space in which windows overlay windows. In addition to their place in the  letterpress to the ubiquitous rulers, guides, and  letterpress to the ubiquitous rulers, guides, and
+background of design production, grids have become explicit theoretical  coordinate systems of graphics applications.  coordinate systems of graphics applications.
+tools. Avant-garde designers in the 1910s and 1920s exposed the grid of  Although software generates illusions of smooth  Although software generates illusions of
+letterpress, bringing it to the polemical surface of the page. In Switzerland  curves and continuous tones, every digital image  smooth curves and continuous tones, every
+after World War II, graphic designers built a total design methodology  or mark is constructed—ultimately—from a grid  digital image or mark is constructed—
+around the typographic grid, hoping to build from it a new and rational  of neatly bounded blocks. The ubiquitous  ultimately—from a grid of neatly bounded
+social order. The grid has evolved across centuries of typographic evolution.  language of the gui (graphical user interface)  blocks. The ubiquitous language of the gui
+For graphic designers, grids are carefully honed intellectual devices,  creates a gridded space in which windows  (graphical user interface) creates a gridded
+infused with ideology and ambition, and they are the inescapable mesh that  overlay windows. In addition to their place in  space in which windows overlay windows. In
+filters, at some level of resolution, nearly every system of writing and  the background of design production, grids have  addition to their place in the background of
+The typographic grid is a proportional regulator for composition, tables, pictures, etc. It is a formal programme to accommodate x unknown items.The typographic grid is a proportional regulator for composition, tables, pictures, etc. It is a formal programme to accommodate x unknown items. The typographic grid is a proportional regulator for composition, tables, pictures, etc. It is a formal programme to accommodate x unknown items.The typographic grid is a proportional regulator for composition, tables, pictures, etc. It is a formal programme to accommodate x unknown items. The typographic grid is a proportional regulator for composition, tables, pictures, etc. It is a formal programme to accommodate x unknown items.The typographic grid is a proportional regulator for composition, tables, pictures, etc. It is a formal programme to accommodate x unknown items. The typographic grid is a proportional regulator for composition, tables, pictures, etc. It is a formal programme to accommodate x unknown items.The typographic grid is a proportional regulator for composition, tables, pictures, etc. It is a formal programme to accommodate x unknown items. The typographic grid is a proportional regulator for composition, tables, pictures, etc. It is a formal programme to accommodate x unknown items.The typographic grid is a proportional regulator for composition, tables, pictures, etc. It is a formal programme to accommodate x unknown items.design production, grids have become exThe typographic grid is a proportional regulator for composition, tables, pictures, etc. It is a formal programme to accommodate x unknown items.The typographic grid is a proportional regulator for composition, tables, pictures, etc. It is a formal programme to accommodate x unknown items. plicit
 _This modular grid has four columns and four rows. An image or a text block can occupy one or more modules._
 
 _Endless variations are possible._
@@ -4911,9 +5196,47 @@ To style headlines, captions, and other elements, choose line spacing that works
 
 Where possible, position all page elements in relation to the baseline grid. Don’t force it, though. Sometimes a layout works better when you override the grid. View the baseline grid when you want to check the position of elements; turn it off when it’s distracting.
 
-<!-- Start of picture text -->
-In a modular grid, horizontal<br>guidelines are placed in relation to<br>the overall  baseline grid  of the<br>document. Baseline grids help<br>designers build pages in which all (or<br>nearly all) elements are anchored by a<br>common rhythm. Start by choosing<br>the typesize and leading of your text,<br>such as 10-pt Scala Pro with 12 pts<br>leading (10/12). Avoid auto leading so<br>that you can work with a whole<br>number that multiplies and divides<br>cleanly. Use this line space increment<br>to determine the baseline grid in<br>your document Preferences. Adjust<br>the top or bottom page margin to<br>absorb any extra space left over by the<br>baseline grid.<br> Determine the number of<br>horizontal units in relation to the<br>numer of lines in the baseline grid.<br>Count how many lines fit in a full<br>column of text. Find a number that<br>divides easily into this measure to<br>create horizontal page divisions. A<br>column with 42 lines of text divides<br>neatly into 7 horizontal modules with<br>six lines each. If necessary, adjust the<br>page margins to eliminate extra lines.<br> To style headlines, captions, and<br>other elements, choose line spacing<br>that works with the baseline grid,<br>such as 18/24 for headlines, 14/18 for<br>subheads, and 8/12 for captions.<br>Where possible, position all page<br>elements in relation to the baseline<br>grid. Don’t force it, though.<br>Sometimes a layout works better<br>when you override the grid. View the<br>baseline grid when you want to check<br>the position of elements; turn it off<br><!-- End of picture text -->
-
+In a modular grid, horizontal
+guidelines are placed in relation to
+the overall  baseline grid  of the
+document. Baseline grids help
+designers build pages in which all (or
+nearly all) elements are anchored by a
+common rhythm. Start by choosing
+the typesize and leading of your text,
+such as 10-pt Scala Pro with 12 pts
+leading (10/12). Avoid auto leading so
+that you can work with a whole
+number that multiplies and divides
+cleanly. Use this line space increment
+to determine the baseline grid in
+your document Preferences. Adjust
+the top or bottom page margin to
+absorb any extra space left over by the
+baseline grid.
+ Determine the number of
+horizontal units in relation to the
+numer of lines in the baseline grid.
+Count how many lines fit in a full
+column of text. Find a number that
+divides easily into this measure to
+create horizontal page divisions. A
+column with 42 lines of text divides
+neatly into 7 horizontal modules with
+six lines each. If necessary, adjust the
+page margins to eliminate extra lines.
+ To style headlines, captions, and
+other elements, choose line spacing
+that works with the baseline grid,
+such as 18/24 for headlines, 14/18 for
+subheads, and 8/12 for captions.
+Where possible, position all page
+elements in relation to the baseline
+grid. Don’t force it, though.
+Sometimes a layout works better
+when you override the grid. View the
+baseline grid when you want to check
+the position of elements; turn it off
 baseline grid _In InDesign, set the baseline grid in the Preferences>Grids and Guides window. Create horizontal divisions in Layout>Create Guides. Make the horizontal guides correspond to the baselines of the page’s primary text by choosing a number of rows that divides evenly into the number of lines in a full column of text._
 
 **<u>nerd alert:</u>** <u>Working in InDesign, you can make your text frames automatically align with the baseline grid. Go to Object>Text Frame Options>Baseline Options and choose Leading. If your</u> leading (line spacing) is 12 pts, the first <u>baseline will fall 12 pts from the top of the text frame.</u>
@@ -4941,32 +5264,219 @@ grid | 199
 
 **modular grid**
 
-<!-- Start of picture text -->
-design like you give a damn Book, 2006.<br>Designers: Paul Carlos, Urshula Barbour,<br>Katharina Seifert, and Farha Khan/Pure + Applied.<br>Authors: Architecture for Humanity, Kate Stohr,<br>and Cameron Sinclair.  This book design uses a<br>modular grid to bring order to complex content. Some<br>pages are dense with body text, captions, and small<br>images, while others feature full-bleed photography<br>layered with short statements and hard-hitting<br>statistics.<br>“Architecture is a process of  Conventional “handcrafted” homes had undergone “no structural<br>giving form and pattern to the  advances in 5,000 years,” Fuller argued. They were poorly lit, required much maintenance, and did not make effi cient use of raw<br>social life of the community.  materials. Most conventional buildings depended on gravity for their<br>Architecture is not an  strength. But what if a building could be suspended, as a sail from a<br>individual act performed by an  mast, allowing for greater strength and the use of fewer materials? Fuller’s thinking led to the design of the Dymaxion House,<br>with his emotions. Building is  artist-architect and charged  a small-scale model of which was fi rst exhibited at a Marshall  Field’s department store in Chicago in 1929. His radical scheme embraced the principle of tension and aimed to do  “ more with less. ”<br>a collective action.” It was spherical, to make effi cient use of materials, and clad in<br>maintenance-free aluminum. It was naturally climate controlled and<br>Hannes Meyer, director of Bauhaus, 1928 to 1930 Walter Gropius, slab apartment blocks on the Wannsee Shore, Berlin, 1931 could be lit by a single light source through a system of mirrors and<br>dimmers. All the mechanicals, wiring, and appliances were built into<br>the walls and mast to allow for easy replacement. The house was<br>built two prototypes based on his ideas for exhibition: The  immeubles  Others would also experiment with standardized building  also one of the fi rst examples of self-suffi cient (or “autonomous,”<br>villas  (1922) and the Maison Citrohan (1922), a play on the automobile  components, modular systems, and prefabrication, including the  as Fuller put it) green design. Wind turbines produced energy. The<br>name Citroën. Throughout the ’20s Le Corbusier expounded on his  French industrial designer Jean Prouvé and Frank Lloyd Wright, but  roof collected rainwater. Water-saving “fog guns” handled washing<br>ideas for a new industrialized architecture in a series of manifestos  perhaps none more passionately than the American inventor  (including people), and Fuller’s “package toilet” composted waste<br>and urban plans.  R. Buckminster Fuller.  and recovered methane gas. 13<br>Another early pioneer of prefabrication and component building  Fuller arrived on what he termed “spaceship earth” in 1895. Like  While the Dymaxion House was unabashedly ahead of its time<br>systems was the German architect Walter Gropius. Gropius, who  Gropius and Le Corbusier, he believed that mass-manufactured  (it would be two decades before Fuller could fi nd backing to build<br>founded the Bauhaus and served as its director from 1919 to 1928,  dwellings represented the future of housing. His most lasting  a full-scale prototype), the concept of building with tension rather<br>personifi ed the architect as public servant and teacher. Throughout  contribution, however, was his fervent belief in the power of design  than compression would become central to Fuller’s work and<br>the ’20s and ’30s Gropius experimented with prefabricated wall  to improve the human condition. In a sense Fuller, who was known  would eventually lead to his most lasting contribution to the fi eld<br>panels and eventually whole structures. During his tenure and that of  for his eccentric use of language and his marathon lectures (the  of humanitarian design: the geodesic dome. Fuller’s principle<br>his successors, the Bauhaus became a nexus for socially conscious  longest lasted 42 hours and only recently has been fully transcribed),  of tensegrity became a staple of tent design, and by extension,<br>design. was the fi rst evangelist of humanitarian design. emergency shelter, that endures to this day.<br>Gropius, along with Marcel Breuer, is also credited with designing  In 1927, after the death of his elder daughter and the collapse of   Like the Dymaxion House, few of these early designs for “factory-<br>the f rst slab apartment block. This new building type, which would  i his f rst business, he found himself at the edge of Lake Michigan  i built ”  housing achieved widespread commercial viability. For<br>become the model for many future affordable-housing projects, was  contemplating suicide. He was a failure, “a throw-away.” What  example, Le Corbusier’s low-cost housing for workers in Pessac,<br>conceived to overcome the cramped, lightless tenement housing  brought him from the brink, he later recounted, was the simple idea  near Bordeaux, France, went unoccupied for eight years after it was<br>that had resulted from rampant land speculation at the turn of the  that his experience might ultimately be somehow useful to his fellow  built. However, this concept of mass-produced housing would have<br>century. The basic plan consisted of parallel rows of four- to 11-story  human beings. Rather than taking his own life, he decided to embark  a number of lasting implications for low-cost shelter. It prefi gured<br>apartment blocks. Each slab was only one apartment deep with  on a lifelong experiment, using himself as his own best research  a move away from the craft of building toward the technology of<br>windows front and back. The slabs were sited on a “superblock” at  subject. He became “Guinea Pig B” (for Bucky), the world’s fi rst test  building. It took design out of the realm of the many and put it in<br>an angle to the street with communal green spaces between them to  pilot of a “design-science revolution,” the sole purpose of which was  the hands of an educated few. Perhaps more important, it negated<br>allow maximum sunlight into each apartment. 12 to improve “human livingry,” and he started with the house. the need for a dialogue between the architect and the occupant.<br>1929  1930 1931 1931 1934<br>Dymaxion House  Housing Act of 1930 Prefabricated houses built for the  Flood Modern Housing<br>Chicago, Ill., USA  England Hirsch Copper and Brass Works China Catherine Bauer<br>R. Buckminster Fuller 1930–39 Finow, GermanyWalter Gropius The Yellow River, the second largest river in China, fl oods. Death toll  1934<br>Drought and Dust Storms Midwestern and southern plains, USA 1931 million. The fl ooding is followed by estimates range from 850,000 to four  National Housing Act of 1934 USA<br>Slab apartment blocks on the  famine and outbreaks of disease.<br>Wannsee shore<br>Berlin, Germany<br>Walter Gropius<br>Give a Damn<br>Design Like You Edited by Architecture for HumanityArchitectural Responses                  to Humanitarian Crises_<br>36<br>1930 s<br><!-- End of picture text -->
-
+design like you give a damn Book, 2006.
+Designers: Paul Carlos, Urshula Barbour,
+Katharina Seifert, and Farha Khan/Pure + Applied.
+Authors: Architecture for Humanity, Kate Stohr,
+and Cameron Sinclair.  This book design uses a
+modular grid to bring order to complex content. Some
+pages are dense with body text, captions, and small
+images, while others feature full-bleed photography
+layered with short statements and hard-hitting
+statistics.
+“Architecture is a process of  Conventional “handcrafted” homes had undergone “no structural
+giving form and pattern to the  advances in 5,000 years,” Fuller argued. They were poorly lit, required much maintenance, and did not make effi cient use of raw
+social life of the community.  materials. Most conventional buildings depended on gravity for their
+Architecture is not an  strength. But what if a building could be suspended, as a sail from a
+individual act performed by an  mast, allowing for greater strength and the use of fewer materials? Fuller’s thinking led to the design of the Dymaxion House,
+with his emotions. Building is  artist-architect and charged  a small-scale model of which was fi rst exhibited at a Marshall  Field’s department store in Chicago in 1929. His radical scheme embraced the principle of tension and aimed to do  “ more with less. ”
+a collective action.” It was spherical, to make effi cient use of materials, and clad in
+maintenance-free aluminum. It was naturally climate controlled and
+Hannes Meyer, director of Bauhaus, 1928 to 1930 Walter Gropius, slab apartment blocks on the Wannsee Shore, Berlin, 1931 could be lit by a single light source through a system of mirrors and
+dimmers. All the mechanicals, wiring, and appliances were built into
+the walls and mast to allow for easy replacement. The house was
+built two prototypes based on his ideas for exhibition: The  immeubles  Others would also experiment with standardized building  also one of the fi rst examples of self-suffi cient (or “autonomous,”
+villas  (1922) and the Maison Citrohan (1922), a play on the automobile  components, modular systems, and prefabrication, including the  as Fuller put it) green design. Wind turbines produced energy. The
+name Citroën. Throughout the ’20s Le Corbusier expounded on his  French industrial designer Jean Prouvé and Frank Lloyd Wright, but  roof collected rainwater. Water-saving “fog guns” handled washing
+ideas for a new industrialized architecture in a series of manifestos  perhaps none more passionately than the American inventor  (including people), and Fuller’s “package toilet” composted waste
+and urban plans.  R. Buckminster Fuller.  and recovered methane gas. 13
+Another early pioneer of prefabrication and component building  Fuller arrived on what he termed “spaceship earth” in 1895. Like  While the Dymaxion House was unabashedly ahead of its time
+systems was the German architect Walter Gropius. Gropius, who  Gropius and Le Corbusier, he believed that mass-manufactured  (it would be two decades before Fuller could fi nd backing to build
+founded the Bauhaus and served as its director from 1919 to 1928,  dwellings represented the future of housing. His most lasting  a full-scale prototype), the concept of building with tension rather
+personifi ed the architect as public servant and teacher. Throughout  contribution, however, was his fervent belief in the power of design  than compression would become central to Fuller’s work and
+the ’20s and ’30s Gropius experimented with prefabricated wall  to improve the human condition. In a sense Fuller, who was known  would eventually lead to his most lasting contribution to the fi eld
+panels and eventually whole structures. During his tenure and that of  for his eccentric use of language and his marathon lectures (the  of humanitarian design: the geodesic dome. Fuller’s principle
+his successors, the Bauhaus became a nexus for socially conscious  longest lasted 42 hours and only recently has been fully transcribed),  of tensegrity became a staple of tent design, and by extension,
+design. was the fi rst evangelist of humanitarian design. emergency shelter, that endures to this day.
+Gropius, along with Marcel Breuer, is also credited with designing  In 1927, after the death of his elder daughter and the collapse of   Like the Dymaxion House, few of these early designs for “factory-
+the f rst slab apartment block. This new building type, which would  i his f rst business, he found himself at the edge of Lake Michigan  i built ”  housing achieved widespread commercial viability. For
+become the model for many future affordable-housing projects, was  contemplating suicide. He was a failure, “a throw-away.” What  example, Le Corbusier’s low-cost housing for workers in Pessac,
+conceived to overcome the cramped, lightless tenement housing  brought him from the brink, he later recounted, was the simple idea  near Bordeaux, France, went unoccupied for eight years after it was
+that had resulted from rampant land speculation at the turn of the  that his experience might ultimately be somehow useful to his fellow  built. However, this concept of mass-produced housing would have
+century. The basic plan consisted of parallel rows of four- to 11-story  human beings. Rather than taking his own life, he decided to embark  a number of lasting implications for low-cost shelter. It prefi gured
+apartment blocks. Each slab was only one apartment deep with  on a lifelong experiment, using himself as his own best research  a move away from the craft of building toward the technology of
+windows front and back. The slabs were sited on a “superblock” at  subject. He became “Guinea Pig B” (for Bucky), the world’s fi rst test  building. It took design out of the realm of the many and put it in
+an angle to the street with communal green spaces between them to  pilot of a “design-science revolution,” the sole purpose of which was  the hands of an educated few. Perhaps more important, it negated
+allow maximum sunlight into each apartment. 12 to improve “human livingry,” and he started with the house. the need for a dialogue between the architect and the occupant.
+1929  1930 1931 1931 1934
+Dymaxion House  Housing Act of 1930 Prefabricated houses built for the  Flood Modern Housing
+Chicago, Ill., USA  England Hirsch Copper and Brass Works China Catherine Bauer
+R. Buckminster Fuller 1930–39 Finow, GermanyWalter Gropius The Yellow River, the second largest river in China, fl oods. Death toll  1934
+Drought and Dust Storms Midwestern and southern plains, USA 1931 million. The fl ooding is followed by estimates range from 850,000 to four  National Housing Act of 1934 USA
+Slab apartment blocks on the  famine and outbreaks of disease.
+Wannsee shore
+Berlin, Germany
+Walter Gropius
+Give a Damn
+Design Like You Edited by Architecture for HumanityArchitectural Responses                  to Humanitarian Crises_
+36
+1930 s
 200 | thinking with type
 
 <!-- Page 201 -->
 
 one grid; endless possibilities
 
-<!-- Start of picture text -->
- women<br>WORK<br>2 / 3 of the world’s working hours,<br>PRODUCE<br>1 / 2 of the world’s food, and yet<br>EARN<br> 10% of the world’s income and  2 / 3 of the<br>OWN LESS THAN 110 million<br> 1% of the world’s property children not in school are girlsWalter Kalin et al., eds., Baden: Lars Müller, 2004 The Face of Human Rights ,<br>Walter Kalin et al., eds., Lars Müller, 2004 The Face of Human Rights , Baden:<br>Women constitute70% of the<br>BETWEEN estimated1,300,000,000<br>40of sexual assaults are committed against girls  - 60% people living in absolute povertyWalter Kalin et al., eds., Baden: Lars Müller, 2004 The Face of Human Rights ,<br>younger than 16.<br>“Prevention and response to sexual and gender-based violencein refugee situations”, UNHCR Helena Sandman<br>In war-torn countries<br>and areas devastated by<br>disaster, the presence<br>of UNHCR tents is one of<br>the fi rst signs of aid.<br>Designers have tried to rethink this<br>basic tent for decades. Everything from<br>prefabricated structures to shipping<br>containers to polyurethane yurts has been<br>suggested or attempted. But as the agency<br>Lightweight  politely points out in its guide to emergency materials, to date none of these systems<br>Emergency TentLocationDateOrganization _2002–present _Various_Offi ce of the United Nations High  has proven effective in refugee situations. Most fail simply because other emergency shelter arrangements will have been made before these systems even arrive. Some tent alternatives are perceived as “too<br>Commissioner for Refugees (UNHCR)  End client populations Design consultantManufacturer (Pvt.) Limited, Lahore, Pakistan Cost per unitArea _178 sq. ft./16.5 sq. m _Refugees, internally displaced _Approx. $100 _H. Sheikh Noor-ud-Din & Sons _Ghassem Fardanesh  permanent,” making them diffi cult to site in host communities and creating less incentive for a refugee to return home. Others are diffi cult or costly to replicate. growing sense within the agency that the design of the standard family tent could and should be radically overhauled. In most But in recent years there has been a<br>OccupancyDimensionsWeight _91 lb./41.5 kg_4–5 people_18 x 9.8 x 6.9 ft./5.5 x 3 x 2.1 m  emergencies the agency sends out plastic sheeting fi rst. Depending on the size and complexity of the crisis, this sheeting may be the response of fi rst and last resort. However, in cases where local materials<br>are not available to build more permanent structures, where families cannot fi nd shelter within the community or are<br>displaced for longer periods of time, the<br>UNHCR provides more durable alternatives —<br>typically a ridge-style or center-pole-double-fl y tent made from canvas. Yet these canvas tents are not only heavy, cumbersome to<br>carry, and costly to ship, but because canvas<br>rots they deteriorate quickly and cannot<br>be stockpiled for long periods. Wear and tear on the weakened material in the fi eld<br>signifi cantly shortens the useful lifespan of the shelter.design for the basic family tent it regularly dispatched to areas of crisis. The agency’s In 2002 the UNHCR began testing a new  The UNHCR’s new Lightweight Emergency Tents in use in Meulaboh, West Sumatra, following the Indian Ocean tsunami of 2004 © T. Pengilley/UNHCR<br>GripClipsLocationDateDesignerManufacturerCost _$8–10 (set of 4) _1975–present _Various_Robert Gillis_Shelter Systems It would be safe to say that few people know the ins and outs of tents better than Robert Gillis. Not only did he design the fi rst geodesic backpacking tent, based on Buckminster Fuller’s ideas, for The North Face in the 1970s, but he also lived in a collection of tents (with his wife and three children) for more than 20 years—all of which he designed himself, including the tent that housed the family washing machine.  a way to “hold on to it.” Gillis explains: “It was diffi cult to join the material without puncturing it. But puncturing it is a bad idea because it weakens it. The material deteriorates less if you don’t injure it.” The designer went through more than 10 different iterations before arriving at the GripClip, a small plastic fastener that clips onto any type of sheeting and ties it to a frame. fundamental element, the connection between the sheeting and the support, enabled Gillis to component of relief projects. However, working with plastic sheeting meant fi nding Reducing the shelter to its most  with one large sheet of material, these tents are less stable in the wind than dome-shaped tents. Using GripClips, Gillis found he was able to layer sheeting in shingles to create a more stable structure that would also shed rain. “And I didn’t have to sew it or heat-weld it or anything,” he recalls. “Here was the perfect thing: It was totally wonderful.” creating clips and fasteners to attach plastic sheeting to roofs, frameworks, piping, or plywood, allowing families to turn damaged structures into transitional homes while they rebuild. More recently Gillis has focused on  opposite A GripClip, secured to a cross-piece of frame, shown from inside a shelter. The frame pieces aresecured with plastic wrap. above GripClip’s two plastic parts are designed to be twisted together with a piece of sheeting between them. The clip itself can be fastened to a frame structure with plastic ties, rope, or pipe clamps.  right Robert Gillis inside a tent built with GripClips. All photographs © www.dometents.com<br>have stemmed from efforts to improve his Although many of Gillis’s tent innovations  design a number of tents, from a basic shelter frame kit to more elaborate dome structures.<br>own living conditions, from the beginning he  The clips also offered another advantage:<br>saw the potential for translating his ideas to  They allowed for a range of shapes. Whereas<br>emergency shelter—in particular using the plastic sheeting that has become a standard  most relief agencies distribute tunnel-shaped tents because the structure can be covered<br>222 223<br>60 61<br>Housing<br>Lightweight Emergency Tent<br>Design Like You Give a Damn<br>68 69<br>Housing<br>GripClips<br>Design Like You Give a Damn<br><!-- End of picture text -->
-
+women
+WORK
+2 / 3 of the world’s working hours,
+PRODUCE
+1 / 2 of the world’s food, and yet
+EARN
+ 10% of the world’s income and  2 / 3 of the
+OWN LESS THAN 110 million
+ 1% of the world’s property children not in school are girlsWalter Kalin et al., eds., Baden: Lars Müller, 2004 The Face of Human Rights ,
+Walter Kalin et al., eds., Lars Müller, 2004 The Face of Human Rights , Baden:
+Women constitute70% of the
+BETWEEN estimated1,300,000,000
+40of sexual assaults are committed against girls  - 60% people living in absolute povertyWalter Kalin et al., eds., Baden: Lars Müller, 2004 The Face of Human Rights ,
+younger than 16.
+“Prevention and response to sexual and gender-based violencein refugee situations”, UNHCR Helena Sandman
+In war-torn countries
+and areas devastated by
+disaster, the presence
+of UNHCR tents is one of
+the fi rst signs of aid.
+Designers have tried to rethink this
+basic tent for decades. Everything from
+prefabricated structures to shipping
+containers to polyurethane yurts has been
+suggested or attempted. But as the agency
+Lightweight  politely points out in its guide to emergency materials, to date none of these systems
+Emergency TentLocationDateOrganization _2002–present _Various_Offi ce of the United Nations High  has proven effective in refugee situations. Most fail simply because other emergency shelter arrangements will have been made before these systems even arrive. Some tent alternatives are perceived as “too
+Commissioner for Refugees (UNHCR)  End client populations Design consultantManufacturer (Pvt.) Limited, Lahore, Pakistan Cost per unitArea _178 sq. ft./16.5 sq. m _Refugees, internally displaced _Approx. $100 _H. Sheikh Noor-ud-Din & Sons _Ghassem Fardanesh  permanent,” making them diffi cult to site in host communities and creating less incentive for a refugee to return home. Others are diffi cult or costly to replicate. growing sense within the agency that the design of the standard family tent could and should be radically overhauled. In most But in recent years there has been a
+OccupancyDimensionsWeight _91 lb./41.5 kg_4–5 people_18 x 9.8 x 6.9 ft./5.5 x 3 x 2.1 m  emergencies the agency sends out plastic sheeting fi rst. Depending on the size and complexity of the crisis, this sheeting may be the response of fi rst and last resort. However, in cases where local materials
+are not available to build more permanent structures, where families cannot fi nd shelter within the community or are
+displaced for longer periods of time, the
+UNHCR provides more durable alternatives —
+typically a ridge-style or center-pole-double-fl y tent made from canvas. Yet these canvas tents are not only heavy, cumbersome to
+carry, and costly to ship, but because canvas
+rots they deteriorate quickly and cannot
+be stockpiled for long periods. Wear and tear on the weakened material in the fi eld
+signifi cantly shortens the useful lifespan of the shelter.design for the basic family tent it regularly dispatched to areas of crisis. The agency’s In 2002 the UNHCR began testing a new  The UNHCR’s new Lightweight Emergency Tents in use in Meulaboh, West Sumatra, following the Indian Ocean tsunami of 2004 © T. Pengilley/UNHCR
+GripClipsLocationDateDesignerManufacturerCost _$8–10 (set of 4) _1975–present _Various_Robert Gillis_Shelter Systems It would be safe to say that few people know the ins and outs of tents better than Robert Gillis. Not only did he design the fi rst geodesic backpacking tent, based on Buckminster Fuller’s ideas, for The North Face in the 1970s, but he also lived in a collection of tents (with his wife and three children) for more than 20 years—all of which he designed himself, including the tent that housed the family washing machine.  a way to “hold on to it.” Gillis explains: “It was diffi cult to join the material without puncturing it. But puncturing it is a bad idea because it weakens it. The material deteriorates less if you don’t injure it.” The designer went through more than 10 different iterations before arriving at the GripClip, a small plastic fastener that clips onto any type of sheeting and ties it to a frame. fundamental element, the connection between the sheeting and the support, enabled Gillis to component of relief projects. However, working with plastic sheeting meant fi nding Reducing the shelter to its most  with one large sheet of material, these tents are less stable in the wind than dome-shaped tents. Using GripClips, Gillis found he was able to layer sheeting in shingles to create a more stable structure that would also shed rain. “And I didn’t have to sew it or heat-weld it or anything,” he recalls. “Here was the perfect thing: It was totally wonderful.” creating clips and fasteners to attach plastic sheeting to roofs, frameworks, piping, or plywood, allowing families to turn damaged structures into transitional homes while they rebuild. More recently Gillis has focused on  opposite A GripClip, secured to a cross-piece of frame, shown from inside a shelter. The frame pieces aresecured with plastic wrap. above GripClip’s two plastic parts are designed to be twisted together with a piece of sheeting between them. The clip itself can be fastened to a frame structure with plastic ties, rope, or pipe clamps.  right Robert Gillis inside a tent built with GripClips. All photographs © www.dometents.com
+have stemmed from efforts to improve his Although many of Gillis’s tent innovations  design a number of tents, from a basic shelter frame kit to more elaborate dome structures.
+own living conditions, from the beginning he  The clips also offered another advantage:
+saw the potential for translating his ideas to  They allowed for a range of shapes. Whereas
+emergency shelter—in particular using the plastic sheeting that has become a standard  most relief agencies distribute tunnel-shaped tents because the structure can be covered
+222 223
+60 61
+Housing
+Lightweight Emergency Tent
+Design Like You Give a Damn
+68 69
+Housing
+GripClips
+Design Like You Give a Damn
 grid | 201
 
 <!-- Page 202 -->
 
-<!-- Start of picture text -->
-exercise: modular grid<br>Use a modular grid to arrange a text in as<br>Common typographic disorders<br>many ways as you can. By employing just one<br>Various forms of dysfunction appear among populations exposed<br>to typography for long periods of time. Listed here are a number<br>size of type and flush left alignment only, you  of frequently observed afflictions.<br>will construct a typographic hierarchy  typophilia<br>exclusively by means of spatial arrangement.  letters, often to the exclusion of other interests and object choices. An excessive attachment to and fascination with the shape of<br>To make the project more complex, begin  Typophiliacs usually die penniless and alone.<br>typophobia<br>adding variables such as weight, size, and  The irrational dislike of letterforms, often marked by a preference for<br>icons, dingbats, and—in fatal cases—bullets and daggers. The fears<br>alignment. of the typophobe can often be quieted (but not cured) by steady doses of Helvetica and Times Roman.<br>typochondria<br>A persistent anxiety that one has selected the wrong typeface. This<br>condition is often paired with okd (optical kerning disorder), the need<br>to constantly adjust and readjust the spaces between letters.<br>Common   Common<br>typographic   typographic<br>disorders disorders<br>Various forms of dysfunction appear among  Various forms of dysfunction appear among  typophilia<br>populations exposed to typography for long  populations exposed to typography for long  An excessive attachment to and fascination<br>periods of time. Listed here are a number of  periods of time. Listed here are a number of  with the shape of letters, often to the<br>frequently observed afflictions. frequently observed afflictions. exclusion of other interests and object<br>choices. Typophiliacs usually die penniless<br>and alone.<br>typophilia typophobia typochondria typophobia<br>The irrational dislike of letterforms, often<br>An excessive  The irrational dislike  A persistent anxiety  marked by a preference for icons, dingbats,<br>attachment to and  of letterforms, often  that one has selected  and—in fatal cases—bullets and daggers.<br>fascination with the  marked by a  the wrong typeface.  The fears of the typophobe can often be<br>shape of letters, often  preference for icons,  This condition is often  quieted (but not cured) by steady doses of<br>to the exclusion of  dingbats, and—in  paired with OKD  Helvetica and Times Roman.<br>other interests and  fatal cases—bullets  (optical kerning<br>object choices.  and daggers. The  disorder), the need to  typochondria<br>Typophiliacs usually  fears of the  constantly adjust and  A persistent anxiety that one has selected the<br>die penniless and  typophobe can often  readjust the spaces  wrong typeface. This condition is often paired<br>alone. be quieted (but not  between letters. with OKD (optical kerning disorder), the need<br>cured) by steady  to constantly adjust and readjust the spaces<br>doses of Helvetica  between letters.<br>and Times Roman.<br>202 | thinking with type<br><!-- End of picture text -->
-
+exercise: modular grid
+Use a modular grid to arrange a text in as
+Common typographic disorders
+many ways as you can. By employing just one
+Various forms of dysfunction appear among populations exposed
+to typography for long periods of time. Listed here are a number
+size of type and flush left alignment only, you  of frequently observed afflictions.
+will construct a typographic hierarchy  typophilia
+exclusively by means of spatial arrangement.  letters, often to the exclusion of other interests and object choices. An excessive attachment to and fascination with the shape of
+To make the project more complex, begin  Typophiliacs usually die penniless and alone.
+typophobia
+adding variables such as weight, size, and  The irrational dislike of letterforms, often marked by a preference for
+icons, dingbats, and—in fatal cases—bullets and daggers. The fears
+alignment. of the typophobe can often be quieted (but not cured) by steady doses of Helvetica and Times Roman.
+typochondria
+A persistent anxiety that one has selected the wrong typeface. This
+condition is often paired with okd (optical kerning disorder), the need
+to constantly adjust and readjust the spaces between letters.
+Common   Common
+typographic   typographic
+disorders disorders
+Various forms of dysfunction appear among  Various forms of dysfunction appear among  typophilia
+populations exposed to typography for long  populations exposed to typography for long  An excessive attachment to and fascination
+periods of time. Listed here are a number of  periods of time. Listed here are a number of  with the shape of letters, often to the
+frequently observed afflictions. frequently observed afflictions. exclusion of other interests and object
+choices. Typophiliacs usually die penniless
+and alone.
+typophilia typophobia typochondria typophobia
+The irrational dislike of letterforms, often
+An excessive  The irrational dislike  A persistent anxiety  marked by a preference for icons, dingbats,
+attachment to and  of letterforms, often  that one has selected  and—in fatal cases—bullets and daggers.
+fascination with the  marked by a  the wrong typeface.  The fears of the typophobe can often be
+shape of letters, often  preference for icons,  This condition is often  quieted (but not cured) by steady doses of
+to the exclusion of  dingbats, and—in  paired with OKD  Helvetica and Times Roman.
+other interests and  fatal cases—bullets  (optical kerning
+object choices.  and daggers. The  disorder), the need to  typochondria
+Typophiliacs usually  fears of the  constantly adjust and  A persistent anxiety that one has selected the
+die penniless and  typophobe can often  readjust the spaces  wrong typeface. This condition is often paired
+alone. be quieted (but not  between letters. with OKD (optical kerning disorder), the need
+cured) by steady  to constantly adjust and readjust the spaces
+doses of Helvetica  between letters.
+and Times Roman.
+202 | thinking with type
 <!-- Page 203 -->
 
 one text, one typeface, one grid
 
-<!-- Start of picture text -->
-Common   Various forms of dysfunction appear among<br>typographic   populations exposed to typography for long<br>disorders periods of time. Listed here are a number of<br>frequently observed afflictions.<br>typophilia An excessive attachment to and fascination  Common<br>with the shape of letters, often to the  typographic<br>exclusion of other interests and object  disorders<br>choices. Typophiliacs usually die penniless<br>and alone.<br>typophilia typophobia typochondria<br>typophobia The irrational dislike of letterforms, often  Various forms of  An excessive  The irrational dislike  A persistent anxiety<br>marked by a preference for icons, dingbats,  dysfunction appear  attachment to and  of letterforms, often  that one has selected<br>and—in fatal cases—bullets and daggers.  among populations  fascination with the  marked by a  the wrong typeface.<br>The fears of the typophobe can often be  exposed to  shape of letters, often  preference for icons,  This condition is<br>quieted (but not cured) by steady doses of  typography for long  to the exclusion of  dingbats, and—  often paired with<br>Helvetica and Times Roman. periods of time. Listed  other interests and  in fatal cases—bullets  OKD (optical kerning<br>here are a number of  object choices.  and daggers.   disorder), the need<br>frequently observed  Typophiliacs usually The fears of the  to constantly adjust<br>typochondria A persistent anxiety that one has selected the  afflictions. die penniless and  typophobe can often  and readjust the<br>wrong typeface. This condition is often paired  alone. be quieted (but   spaces between<br>with OKD (optical kerning disorder), the need  not cured) by steady  letters.<br>to constantly adjust and readjust the spaces  doses of Helvetica<br>between letters. and Times Roman.<br>typophilia Various forms of dysfunction appear among  Common   Various forms of dysfunction appear among<br>populations exposed to typography for long  typographic   populations exposed to typography for long<br>periods of time. Listed here are a number of  disorders periods of time. Listed here are a number of<br>frequently observed afflictions. frequently observed afflflictions.<br>typophobia An excessive attachment to and fascination<br>with the shape of letters, often to the<br>exclusion of other interests and object<br>choices. Typophiliacs usually die penniless<br>and alone.<br>typochondria The irrational dislike of letterforms, often<br>marked by a preference for icons, dingbats,<br>and—in fatal cases—bullets and daggers.<br>The fears of the typophobe can often be<br>quieted (but not cured) by steady doses of<br>Helvetica and Times Roman.<br>Common   A persistent anxiety that one has selected<br>typographic   the wrong typeface. This condition is often<br>disorders paired with okd (optical kerning disorder), the<br>need to constantly adjust and readjust the<br>spaces between letters.<br>typophilia<br>Typophiliacs usually die penniless and alone. of other interests and object choices.  with the shape of letters, often to the exclusion  An excessive attachment to and fascination  typophobia<br>Helvetica and Times Roman.<br>quieted (but not cured) by steady doses of  The fears of the typophobe can often be  and—in fatal cases—bullets and daggers.  marked by a preference for icons, dingbats,  The irrational dislike of letterforms, often  between letters. typochondria<br>to constantly adjust and readjust the spaces  with okd (optical kerning disorder), the need  wrong typeface. This condition is often paired  A persistent anxiety that one has selected the<br><!-- End of picture text -->
-
+Common   Various forms of dysfunction appear among
+typographic   populations exposed to typography for long
+disorders periods of time. Listed here are a number of
+frequently observed afflictions.
+typophilia An excessive attachment to and fascination  Common
+with the shape of letters, often to the  typographic
+exclusion of other interests and object  disorders
+choices. Typophiliacs usually die penniless
+and alone.
+typophilia typophobia typochondria
+typophobia The irrational dislike of letterforms, often  Various forms of  An excessive  The irrational dislike  A persistent anxiety
+marked by a preference for icons, dingbats,  dysfunction appear  attachment to and  of letterforms, often  that one has selected
+and—in fatal cases—bullets and daggers.  among populations  fascination with the  marked by a  the wrong typeface.
+The fears of the typophobe can often be  exposed to  shape of letters, often  preference for icons,  This condition is
+quieted (but not cured) by steady doses of  typography for long  to the exclusion of  dingbats, and—  often paired with
+Helvetica and Times Roman. periods of time. Listed  other interests and  in fatal cases—bullets  OKD (optical kerning
+here are a number of  object choices.  and daggers.   disorder), the need
+frequently observed  Typophiliacs usually The fears of the  to constantly adjust
+typochondria A persistent anxiety that one has selected the  afflictions. die penniless and  typophobe can often  and readjust the
+wrong typeface. This condition is often paired  alone. be quieted (but   spaces between
+with OKD (optical kerning disorder), the need  not cured) by steady  letters.
+to constantly adjust and readjust the spaces  doses of Helvetica
+between letters. and Times Roman.
+typophilia Various forms of dysfunction appear among  Common   Various forms of dysfunction appear among
+populations exposed to typography for long  typographic   populations exposed to typography for long
+periods of time. Listed here are a number of  disorders periods of time. Listed here are a number of
+frequently observed afflictions. frequently observed afflflictions.
+typophobia An excessive attachment to and fascination
+with the shape of letters, often to the
+exclusion of other interests and object
+choices. Typophiliacs usually die penniless
+and alone.
+typochondria The irrational dislike of letterforms, often
+marked by a preference for icons, dingbats,
+and—in fatal cases—bullets and daggers.
+The fears of the typophobe can often be
+quieted (but not cured) by steady doses of
+Helvetica and Times Roman.
+Common   A persistent anxiety that one has selected
+typographic   the wrong typeface. This condition is often
+disorders paired with okd (optical kerning disorder), the
+need to constantly adjust and readjust the
+spaces between letters.
+typophilia
+Typophiliacs usually die penniless and alone. of other interests and object choices.  with the shape of letters, often to the exclusion  An excessive attachment to and fascination  typophobia
+Helvetica and Times Roman.
+quieted (but not cured) by steady doses of  The fears of the typophobe can often be  and—in fatal cases—bullets and daggers.  marked by a preference for icons, dingbats,  The irrational dislike of letterforms, often  between letters. typochondria
+to constantly adjust and readjust the spaces  with okd (optical kerning disorder), the need  wrong typeface. This condition is often paired  A persistent anxiety that one has selected the
 grid | 203
 
 <!-- Page 204 -->
@@ -4997,9 +5507,24 @@ Find a chart from an old science book or other source and redesign it. Shown at 
 
 The redesign below eliminates many of the ruled lines, replacing them, where needed, with a pale tone that unifies the long horizontal rows of data. The redesigned chart also replaces most of the numerals with dots, a technique that lets the eye visually compare the results without having to read each numeral separately.
 
-<!-- Start of picture text -->
-pt 10<br>14<br>15<br>29<br>ct 02<br>06<br>al<br>left taken thrown both nest left taken thrown both nest<br>alone to nest in water and water alone to nest in water and water<br>ov 20<br>22<br>ec 01<br>05<br>an 15<br>17<br>al<br>chloroformed ants<br>intoxicated ants<br><!-- End of picture text -->
-
+pt 10
+14
+15
+29
+ct 02
+06
+al
+left taken thrown both nest left taken thrown both nest
+alone to nest in water and water alone to nest in water and water
+ov 20
+22
+ec 01
+05
+an 15
+17
+al
+chloroformed ants
+intoxicated ants
 206 | thinking with type
 
 <!-- Page 207 -->
