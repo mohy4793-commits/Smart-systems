@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#263a31">
+  <title>Smart Systems Studio</title>
+  <link rel="stylesheet" href="/studio.css">
+  <script type="module" src="/app.mjs"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="frame bar">
+      <a class="wordmark" href="/" lang="en" dir="ltr">Smart Systems <span>Studio</span></a>
+      <span id="library-info" class="library-info"></span>
+    </div>
+  </header>
+  <main class="frame">
+    <div class="intro">
+      <h1>استوديو التصميم</h1>
+      <p>من قراءة المدخل إلى فكرة قابلة للتنفيذ.</p>
+    </div>
+    <div class="workspace">
+      <aside class="card inputs">
+        <form id="intake">
+          <h2>المهمة</h2>
+          <label for="brief">الفكرة أو الغرض</label>
+          <textarea id="brief" rows="5" maxlength="12000" placeholder="ماذا تريد أن يفهم المشاهد؟ أضف السياق أو النص المعتمد إذا توفر."></textarea>
+          <label for="photos">الصور</label>
+          <input id="photos" type="file" accept="image/jpeg,image/png,image/webp" multiple>
+          <small>حتى ثلاث صور. الأولى هي الأصل عند تركيب طبقة.</small>
+          <div id="photo-strip" class="photo-strip"></div>
+          <label for="system">نظام التصميم</label>
+          <select id="system"><option value="">اختيار تلقائي حسب المهمة</option></select>
+          <label for="photo-use">استخدام الصورة</label>
+          <select id="photo-use">
+            <option value="auto">حسب النظام</option>
+            <option value="original">تركيب طبقة فوق الأصل</option>
+            <option value="reference">استلهام الصورة لإخراج جديد</option>
+          </select>
+          <button id="start" type="submit">ابدأ المهمة</button>
+        </form>
+      </aside>
+      <div class="work-area">
+        <p id="status" class="notice" role="status" hidden></p>
+        <p id="error" class="notice error" role="alert" hidden></p>
+        <section id="welcome" class="card empty">
+          <h2>لوحة العمل</h2>
+          <p>أرفق صورة أو اكتب فكرة لتظهر هنا الملاحظات والمقترحات ونتيجة المراجعة.</p>
+        </section>
+        <section id="work" class="card work" hidden>
+          <div class="section-top">
+            <h2 id="stage-title" tabindex="-1"></h2>
+            <button id="report" type="button" class="quiet" hidden>حفظ التقرير</button>
+          </div>
+          <ol id="steps" class="step-list" aria-label="مراحل العمل"></ol>
+          <div id="analysis"></div>
+          <div id="concepts"></div>
+          <div id="deliverable"></div>
+          <section id="controls" aria-label="تشغيل المرحلة">
+            <div class="section-top">
+              <h3 id="task-title">تشغيل المرحلة</h3>
+              <button id="run-live" class="primary" type="button" hidden>تشغيل المراحل عبر API</button>
+            </div>
+            <p id="live-note" class="fine"></p>
+            <details id="manual" open>
+              <summary>تشغيل يدوي في ChatGPT</summary>
+              <p id="manual-note">انسخ طلب المرحلة وأرفق الصور المبينة. الصق الاستجابة هنا لاستكمال سير العمل.</p>
+              <div id="attachments"></div>
+              <details id="prompt-preview">
+                <summary>عرض نص المهمة</summary>
+                <textarea id="task-text" rows="9" readonly spellcheck="false"></textarea>
+              </details>
+              <button id="copy" type="button" class="quiet">نسخ طلب المرحلة</button>
+              <label for="response">استجابة المرحلة بصيغة JSON</label>
+              <textarea id="response" rows="6" lang="en" dir="ltr" spellcheck="false"></textarea>
+              <button id="accept" type="button">اعتماد الاستجابة</button>
+            </details>
+          </section>
+          <section id="render" aria-label="الإخراج المرئي" hidden>
+            <h3>الإخراج المرئي</h3>
+            <p id="render-note"></p>
+            <div class="render-actions">
+              <button id="generate" type="button" hidden>ولّد الصورة عبر API</button>
+              <label for="artwork">أو حمّل PNG من مولّد الصور</label>
+              <input id="artwork" type="file" accept="image/png">
+            </div>
+            <p id="render-result" role="status"></p>
+            <div id="preview"></div>
+            <a id="download" class="button" download="smart-systems.png" hidden>حفظ الصورة</a>
+          </section>
+        </section>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
