@@ -53,6 +53,7 @@ button:disabled, input:disabled, select:disabled, textarea:disabled { opacity: .
 :focus-visible { outline: 3px solid #b96c40; outline-offset: 3px; }
 #start, #accept { margin-top: 5px; }
 .section-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.action-group { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 .step-list {
   display: flex; flex-wrap: wrap; margin: 16px 0; padding: 0; gap: 6px 12px;
   list-style: none; font-size: 13px;

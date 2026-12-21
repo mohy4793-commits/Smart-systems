@@ -54,7 +54,7 @@ async function api(path, body, method = body === undefined ? "GET" : "POST") {
 
 function setBusy(next) {
   busy = next;
-  for (const id of ["start", "photos", "brief", "system", "photo-use", "run-live", "accept", "generate", "artwork"]) {
+  for (const id of ["start", "photos", "brief", "system", "photo-use", "run-live", "accept", "generate", "artwork", "close-session"]) {
     $(id).disabled = next;
   }
 }
@@ -179,7 +179,17 @@ function showDelivery() {
   const prompt = node("p", delivery.prompt, "prompt");
   prompt.dir = "ltr";
   prompt.lang = "en";
-  result.append(details("برومبت التنفيذ", [prompt], true));
+  const copyPrompt = node("button", "نسخ برومبت التنفيذ", "quiet");
+  copyPrompt.type = "button";
+  copyPrompt.addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(delivery.prompt);
+      message("status", "نُسخ برومبت التنفيذ.");
+    } catch {
+      message("error", "تعذّر النسخ تلقائيًا. حدّد النص وانسخه يدويًا.");
+    }
+  });
+  result.append(details("برومبت التنفيذ", [prompt, copyPrompt], true));
   section.append(result);
 }
 
@@ -188,6 +198,7 @@ function showSession() {
   $("work").hidden = false;
   $("stage-title").textContent = stageNames[session.stage];
   $("report").hidden = !session.analysis;
+  $("close-session").hidden = false;
   $("steps").replaceChildren(...stages.map((stage) => {
     const item = node("li", stageNames[stage]);
     if (stage === session.stage) item.setAttribute("aria-current", "step");
@@ -404,6 +415,33 @@ $("run-live").addEventListener("click", () => run(async () => {
 $("report").addEventListener("click", () => {
   programmaticDownload(new Blob([JSON.stringify(session, null, 2)], { type: "application/json" }), "smart-systems-report.json");
 });
+$("close-session").addEventListener("click", () => run(async () => {
+  if (session) {
+    try {
+      await api("/api/sessions/" + session.id, undefined, "DELETE");
+    } catch {
+      // Session may have expired already; still reset local view.
+    }
+  }
+  session = undefined;
+  task = undefined;
+  activePhotos = [];
+  if (resultUrl) URL.revokeObjectURL(resultUrl);
+  resultUrl = undefined;
+  $("preview").replaceChildren();
+  $("analysis").replaceChildren();
+  $("concepts").replaceChildren();
+  $("deliverable").replaceChildren();
+  $("response").value = "";
+  $("download").hidden = true;
+  $("render-result").textContent = "";
+  $("artwork").value = "";
+  $("close-session").hidden = true;
+  $("report").hidden = true;
+  $("work").hidden = true;
+  $("welcome").hidden = false;
+  $("brief").focus();
+}));
 $("generate").addEventListener("click", () => run(async () => {
   const { image } = await api("/api/sessions/" + session.id + "/render", { confirm: true });
   const bytes = Uint8Array.from(atob(image.split(",")[1]), (letter) => letter.charCodeAt(0));

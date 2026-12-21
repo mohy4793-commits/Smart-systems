@@ -17,9 +17,28 @@ const additionalOutputs = {
   s14: ["المادة", "الحال", "الموقف", "الملصق"],
   s16: ["سجل الحقائق", "الزاوية التحريرية", "الاتجاه الأول", "الاتجاه الثاني", "الاتجاه الثالث"],
   s17a: ["المعالجة الأولى", "المعالجة الثانية", "المعالجة الثالثة"],
+  s17b: ["الاتجاه الأول", "الاتجاه الثاني", "الاتجاه الثالث"],
+  "s18-director": ["عُدّة الهوية", "الاتجاه الأول", "الاتجاه الثاني", "الاتجاه الثالث", "خريطة التصميم"],
   "s18-campaign": ["الوعد ودليله", "الاتجاه الأول", "الاتجاه الثاني", "الاتجاه الثالث"],
   "s18-voice": ["لوحة الألوان", "خريطة التصميم", "النص المعتمد"],
 };
+
+const s16ChaptersByStage = {
+  ideas: new Set([0, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]),
+  deliver: new Set([0, 10, 11, 13, 15, 16, 17, 21]),
+};
+
+export function selectS16Chapters(source, stage) {
+  const allowed = s16ChaptersByStage[stage] ?? s16ChaptersByStage.ideas;
+  return source
+    .split(/(?=^# PART \d+ — )/m)
+    .filter((chapter) => {
+      const match = /^# PART (\d+) — /.exec(chapter);
+      return match && allowed.has(Number(match[1]));
+    })
+    .join("\n")
+    .trim();
+}
 
 const familyNeeds = {
   "03-text": ["color"],
@@ -267,8 +286,7 @@ ${format({ ...selectedInputs, board: session.board, blindReading: session.proof 
   }
 
   const knowledge = selected.system.id === "s16"
-    ? library.text.get(selected.system.file).split(/^# PART /m)
-      .filter((chapter) => /^(?:[23456]|11) — /.test(chapter)).join("\n# PART ")
+    ? selectS16Chapters(library.text.get(selected.system.file), stage)
     : library.text.get(selected.system.file);
   const info = {
     ...selectedInputs,

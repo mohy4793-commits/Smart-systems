@@ -15,4 +15,4 @@ description: >-
 
 سلّم الجدول وعناوين أعمدته، واذكر الوحدات ومفتاح القيم الغائبة عند الحاجة. مثال عقاري. صف لكل وحدة، والمساحة والدفعة الأولى ومدة السداد في أعمدة مختلفة.
 
-استندت المهارة إلى [Data Tables وExercise: Data Tables في Thinking with Type‏، Ellen Lupton](https://github.com/mohy4793-commits/Smart-systems/blob/c61fa91a09454ce33790efc19db0d93f075bc2f8/Thinking_with_Type.md#L5484-L5508). معالجة اختلاف الوحدات والقيم الغائبة تطبيق للاستوديو.
+استندت المهارة إلى *Data Tables* و*Exercise: Data Tables* في كتاب Ellen Lupton، *Thinking with Type*. معالجة اختلاف الوحدات والقيم الغائبة تطبيق للاستوديو.

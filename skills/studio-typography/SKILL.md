@@ -26,4 +26,4 @@ description: >-
 
 ## المرجع
 
-كتاب Ellen Lupton، *Thinking with Type*. استندت المهارة إلى *Scale* و*Mixing Typefaces* في قسم *Letter*، وإلى *Kerning* و*Tracking* و*Line Spacing* و*Alignment* و*Hierarchy* في قسم *Text*. فحص العربية واتجاه العرض والنص المتولّد تطبيق خاص بالاستوديو. [النص المرجعي](https://github.com/mohy4793-commits/Smart-systems/blob/eec115555b9af27171023124fa4c8a3736411979/Thinking_with_Type.md)
+كتاب Ellen Lupton، *Thinking with Type*. استندت المهارة إلى *Scale* و*Mixing Typefaces* في قسم *Letter*، وإلى *Kerning* و*Tracking* و*Line Spacing* و*Alignment* و*Hierarchy* في قسم *Text*. فحص العربية واتجاه العرض والنص المتولّد تطبيق خاص بالاستوديو.

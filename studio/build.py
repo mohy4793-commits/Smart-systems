@@ -8,11 +8,13 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 
 ROOT = Path(__file__).resolve().parents[1]
-RUNTIME_EXTENSIONS = {".mjs", ".css", ".html", ".cmd", ".md", ".py"}
+RUNTIME_EXTENSIONS = {".mjs", ".css", ".html", ".cmd", ".sh", ".md", ".py"}
 
 
 def sources():
     yield ROOT / "README.md"
+    if (ROOT / "package.json").is_file():
+        yield ROOT / "package.json"
     for folder in ("systems", "skills", "project-instructions", "references"):
         yield from (path for path in (ROOT / folder).rglob("*") if path.is_file())
     yield from (path for path in (ROOT / "studio").iterdir()

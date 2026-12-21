@@ -26,4 +26,4 @@ description: >-
 
 ## المرجع
 
-كتاب Josef Albers، *Interaction of Color*. استند اختبار السياق إلى الفصول IV وVI–VIII، وفصل درجات الفاتح والداكن إلى الفصل V، وعلاقات التجاور ومساحة اللون إلى الفصلين XI وXVI. إجراءات المعاينة الرقمية تطبيق للاستوديو. [النص المرجعي](https://github.com/mohy4793-commits/Smart-systems/blob/eec115555b9af27171023124fa4c8a3736411979/Josef%2BAlbers-%2BInteraction%2Bof%2BColor.md)
+كتاب Josef Albers، *Interaction of Color*. استند اختبار السياق إلى الفصول IV وVI–VIII، وفصل درجات الفاتح والداكن إلى الفصل V، وعلاقات التجاور ومساحة اللون إلى الفصلين XI وXVI. إجراءات المعاينة الرقمية تطبيق للاستوديو.
