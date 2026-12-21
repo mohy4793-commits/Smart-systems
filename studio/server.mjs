@@ -1,9 +1,11 @@
 import { createServer } from "node:http";
+import { randomUUID } from "node:crypto";
 import { readFile } from "node:fs/promises";
 import { pathToFileURL } from "node:url";
 import { spawn } from "node:child_process";
 import { familyLabels, systems } from "./catalog.mjs";
-import { acceptStep, getTask, loadLibrary, newSession, publicSession } from "./engine.mjs";
+import { acceptStep, decodeImage, getTask, loadLibrary, newSession, publicSession } from "./engine.mjs";
+import { geminiProvider } from "./gemini.mjs";
 import { openAIProvider } from "./openai.mjs";
 
 const assets = new Map([
@@ -45,15 +47,45 @@ function headers(response) {
   response.setHeader("Cache-Control", "no-store");
   response.setHeader("X-Content-Type-Options", "nosniff");
   response.setHeader("Referrer-Policy", "no-referrer");
-  response.setHeader("Content-Security-Policy", "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; connect-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'");
+  response.setHeader("Content-Security-Policy", "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'");
 }
 
-export async function makeStudio({ provider = openAIProvider(), library } = {}) {
+function selectProviders({ provider, mediaProvider }) {
+  const gemini = mediaProvider ?? geminiProvider();
+  const openai = openAIProvider();
+  const preferred = (process.env.STUDIO_PROVIDER || "").toLowerCase();
+  const primary = provider ?? (
+    preferred === "openai" ? openai
+      : preferred === "gemini" ? gemini
+      : gemini.available ? gemini : openai
+  );
+  const splitEngine = typeof primary?.split === "function" && primary.available
+    ? primary
+    : (gemini.available ? gemini : null);
+  const videoEngine = typeof primary?.animate === "function" && primary.available
+    ? primary
+    : (gemini.available ? gemini : null);
+  return { primary, splitEngine, videoEngine };
+}
+
+export async function makeStudio({ provider, mediaProvider, library } = {}) {
+  const { primary, splitEngine, videoEngine } = selectProviders({ provider, mediaProvider });
   const knowledge = library ?? await loadLibrary();
   const sessions = new Map();
   const publicMetadata = {
-    families: familyLabels, live: provider.available, model: provider.model,
-    imageModel: provider.imageModel, references: knowledge.visuals.size,
+    families: familyLabels,
+    live: Boolean(primary?.available),
+    provider: primary?.name ?? "custom",
+    model: primary?.model ?? "",
+    imageModel: primary?.imageModel ?? "",
+    videoModel: videoEngine?.videoModel ?? "",
+    capabilities: {
+      live: Boolean(primary?.available),
+      render: Boolean(primary?.available),
+      split: Boolean(splitEngine),
+      animate: Boolean(videoEngine),
+    },
+    references: knowledge.visuals.size,
     systems: systems.map(({ id, label, family, image }) => ({ id, label, family, image })),
   };
   const content = new Map(await Promise.all([...assets].map(async ([path, [file, type]]) =>
@@ -99,40 +131,91 @@ export async function makeStudio({ provider = openAIProvider(), library } = {}) 
         const session = newSession(await json(request, maximumRequest));
         if (sessions.size >= 8) throw new RequestError(429, "أغلق جلسة قبل بدء مهمة إضافية.");
         session.touched = Date.now();
+        session.videos = new Map();
         sessions.set(session.id, session);
         return send(publicSession(session), 201);
       }
-      const match = /^\/api\/sessions\/([a-f0-9-]+)(?:\/(task|advance|render))?$/.exec(pathname);
+      const match = /^\/api\/sessions\/([a-f0-9-]+)(?:\/(task|advance|render|split|animate|video)(?:\/([a-f0-9-]+))?)?$/.exec(pathname);
       const session = match && sessions.get(match[1]);
       if (!session) throw new RequestError(404, "الجلسة غير موجودة. ابدأ مهمة جديدة.");
       session.touched = Date.now();
       const action = match[2];
+      const itemId = match[3];
       if (method === "GET" && !action) return send(publicSession(session));
-      if (method === "GET" && action === "task") return send(getTask(session, knowledge));
+      if (method === "GET" && action === "task" && !itemId) return send(getTask(session, knowledge));
+      if (method === "GET" && action === "video" && itemId) {
+        const clip = session.videos?.get(itemId);
+        if (!clip) throw new RequestError(404, "ملف الفيديو غير موجود.");
+        response.writeHead(200, { "Content-Type": clip.mime });
+        response.end(clip.bytes);
+        return;
+      }
       if (session.busy) throw new RequestError(409, "انتظر حتى تكتمل المرحلة الحالية.");
       if (method === "DELETE" && !action) {
         sessions.delete(session.id);
         return send({ closed: true });
       }
-      if (method !== "POST") throw new RequestError(404, "العملية غير متاحة.");
+      if (method !== "POST" || itemId) throw new RequestError(404, "العملية غير متاحة.");
 
       session.busy = true;
       try {
-        const input = await json(request);
+        const maxBody = ["split", "animate"].includes(action) ? maximumRequest : 256 * 1024;
+        const input = await json(request, maxBody);
         if (action === "advance") {
           const task = getTask(session, knowledge);
           if (!task || task.stage !== input?.stage || session.attempt !== input?.attempt) {
             throw new RequestError(409, "انتقلت الجلسة إلى مرحلة أخرى. حدّث الصفحة الحالية.");
           }
           if (input.source !== "live" && input.source !== "manual") throw new RequestError(400, "اختر طريقة تشغيل المرحلة.");
-          const result = input.source === "live" ? await provider.respond(task, session, knowledge) : input.answer;
+          const result = input.source === "live" ? await primary.respond(task, session, knowledge) : input.answer;
           acceptStep(session, result);
           return send(publicSession(session));
         }
         if (action === "render") {
           if (input?.confirm !== true) throw new RequestError(400, "ابدأ التوليد من زر الإخراج.");
           if (session.stage !== "complete") throw new RequestError(409, "يلزم اعتماد فكرة واستكمال خطة الإخراج.");
-          return send({ image: await provider.render(session) });
+          return send({ image: await primary.render(session) });
+        }
+        if (action === "split") {
+          if (input?.confirm !== true) throw new RequestError(400, "ابدأ تقسيم الطبقات من زر التقسيم.");
+          if (!splitEngine) throw new RequestError(503, "اضبط GEMINI_API_KEY لتفعيل تقسيم الطبقات بالذكاء الاصطناعي.");
+          const sourceImage = input.image ? decodeImage(input.image) : session.photos[0];
+          if (!sourceImage) throw new RequestError(400, "أرفق أو ولّد صورة قبل تقسيم الطبقات.");
+          return send(await splitEngine.split(sourceImage, { targets: input.targets }));
+        }
+        if (action === "animate") {
+          if (input?.confirm !== true) throw new RequestError(400, "ابدأ توليد الفيديو من زر التحريك.");
+          if (!videoEngine) throw new RequestError(503, "اضبط GEMINI_API_KEY لتفعيل توليد الفيديو عبر Gemini Omni.");
+          const startImage = input.image ? decodeImage(input.image) : session.photos[0] ?? null;
+          const endImage = input.lastFrame ? decodeImage(input.lastFrame) : null;
+          const prompt = typeof input.prompt === "string" && input.prompt.trim()
+            ? input.prompt.trim()
+            : publicSession(session).motionPrompt;
+          const clip = await videoEngine.animate({
+            prompt,
+            image: startImage,
+            lastFrame: endImage,
+            duration: input.duration,
+            aspectRatio: input.aspectRatio || "9:16",
+            resolution: input.resolution || "720p",
+            previousInteractionId: typeof input.previousInteractionId === "string" ? input.previousInteractionId.trim() : "",
+          });
+          const videoId = randomUUID();
+          session.videos ??= new Map();
+          if (session.videos.size >= 4) {
+            const oldest = session.videos.keys().next().value;
+            session.videos.delete(oldest);
+          }
+          session.videos.set(videoId, { bytes: clip.bytes, mime: clip.mime });
+          return send({
+            videoId,
+            url: `/api/sessions/${session.id}/video/${videoId}`,
+            mime: clip.mime,
+            interactionId: clip.interactionId,
+            duration: clip.duration,
+            aspectRatio: clip.aspectRatio,
+            resolution: clip.resolution,
+          });
         }
         throw new RequestError(404, "العملية غير متاحة.");
       } finally {

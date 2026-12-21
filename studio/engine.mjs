@@ -49,20 +49,38 @@ const scoreNames = ["clarity", "fit", "meaning", "originality", "feasibility", "
 export const MAX_IMAGE_BYTES = 8 * 1024 * 1024;
 export const steps = ["analyze", "ideas", "proof", "review", "deliver"];
 
-function decodeImage(image) {
+function detectImageMime(bytes) {
+  if (bytes.length >= 8 && bytes.subarray(0, 8).toString("hex") === "89504e470d0a1a0a") return "image/png";
+  if (bytes.length >= 3 && bytes.subarray(0, 3).toString("hex") === "ffd8ff") return "image/jpeg";
+  if (bytes.length >= 12 && bytes.subarray(0, 4).toString("ascii") === "RIFF" && bytes.subarray(8, 12).toString("ascii") === "WEBP") {
+    return "image/webp";
+  }
+  return null;
+}
+
+export function decodeImage(image) {
   const maxEncoded = Math.ceil(MAX_IMAGE_BYTES / 3) * 4;
   requireValue(typeof image === "string" && image.length <= maxEncoded + 32, "الحد الأقصى لكل صورة 8 ميغابايت.");
   const match = /^data:(image\/(?:png|jpeg|webp));base64,([A-Za-z0-9+/]+={0,2})$/.exec(image);
   requireValue(match && match[2].length % 4 === 0, "أرفق صورة PNG أو JPEG أو WebP.");
   const bytes = Buffer.from(match[2], "base64");
   requireValue(bytes.length <= MAX_IMAGE_BYTES, "الحد الأقصى لكل صورة 8 ميغابايت.");
-  const signature = {
-    "image/png": bytes.subarray(0, 8).toString("hex") === "89504e470d0a1a0a",
-    "image/jpeg": bytes.subarray(0, 3).toString("hex") === "ffd8ff",
-    "image/webp": bytes.subarray(0, 4).toString("ascii") === "RIFF" && bytes.subarray(8, 12).toString("ascii") === "WEBP",
-  };
-  requireValue(signature[match[1]], "ملف الصورة لا يطابق صيغته.");
-  return image;
+  const detected = detectImageMime(bytes);
+  requireValue(detected !== null, "ملف الصورة لا يطابق صيغته.");
+  return `data:${detected};base64,${match[2]}`;
+}
+
+export function buildMotionPrompt(session) {
+  if (!session?.delivery) return "";
+  const base = session.delivery.prompt || "";
+  const title = session.delivery.title || "";
+  return [
+    "One continuous, subtle 6-second shot animating this finished visual without cutting or altering the core architecture or identity.",
+    title ? `Concept focus: ${title}.` : "",
+    "Keep the camera steady with a slow, natural atmospheric motion (gentle light shift, drifting mist or wind, and one subtle physical movement of the hero element).",
+    "Natural ambient sound only; no speech, no added text, no logos, no sudden scene transitions.",
+    base ? `Visual context: ${base}` : "",
+  ].filter(Boolean).join(" ");
 }
 
 export async function loadLibrary() {
@@ -338,6 +356,6 @@ export function publicSession(session) {
   return {
     id: session.id, stage: session.stage, attempt: session.attempt, analysis: session.analysis,
     route: session.route, board: session.board, proof: session.proof, audit: session.audit,
-    winner: session.winner, delivery: session.delivery,
+    winner: session.winner, delivery: session.delivery, motionPrompt: buildMotionPrompt(session),
   };
 }

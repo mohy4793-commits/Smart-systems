@@ -14,8 +14,8 @@ const stages = ["analyze", "ideas", "proof", "review", "deliver"];
 const ratings = {
   clarity: "وضوح", fit: "انتماء", meaning: "معنى", originality: "أصالة", feasibility: "تنفيذ", dignity: "كرامة",
 };
-let catalog, session, task, busy = false, activePhotos = [], resultUrl;
-let thumbnailUrls = [];
+let catalog, session, task, busy = false, activePhotos = [], resultUrl, resultBlob;
+let thumbnailUrls = [], splitUrls = [], frameUrls = [], lastInteractionId = "";
 
 function node(tag, value = "", className) {
   const element = document.createElement(tag);
@@ -54,7 +54,10 @@ async function api(path, body, method = body === undefined ? "GET" : "POST") {
 
 function setBusy(next) {
   busy = next;
-  for (const id of ["start", "photos", "brief", "system", "photo-use", "run-live", "accept", "generate", "artwork", "close-session"]) {
+  for (const id of [
+    "start", "photos", "brief", "system", "photo-use", "run-live", "accept", "generate", "artwork",
+    "close-session", "split-local", "split-ai", "animate", "animate-edit", "extract-frames",
+  ]) {
     $(id).disabled = next;
   }
 }
@@ -205,17 +208,28 @@ function showSession() {
     return item;
   }));
   const ongoing = stages.includes(session.stage);
+  const caps = catalog.capabilities ?? { live: catalog.live, render: catalog.live, split: false, animate: false };
+  const providerLabel = catalog.provider === "gemini" ? "Google Gemini" : catalog.provider === "openai" ? "OpenAI" : "API";
   $("controls").hidden = !ongoing;
   $("render").hidden = session.stage !== "complete";
-  $("generate").hidden = !catalog.live;
-  $("run-live").hidden = !catalog.live;
-  $("live-note").textContent = catalog.live
-    ? "التشغيل عبر API يرسل المدخلات والمراجع المختارة إلى OpenAI وقد يستهلك رصيد الحساب."
+  $("generate").hidden = !caps.render;
+  $("run-live").hidden = !caps.live;
+  $("split-ai").hidden = !caps.split;
+  $("animate").hidden = !caps.animate;
+  $("animate-edit").hidden = !(caps.animate && lastInteractionId);
+  $("live-note").textContent = caps.live
+    ? `التشغيل عبر API (${providerLabel}) يرسل المدخلات والمراجع المختارة وقد يستهلك رصيد الحساب.`
     : "التشغيل اليدوي يعمل دون مفتاح API.";
+  $("motion-note").textContent = caps.animate
+    ? `توليد وتحريك الفيديو عبر ${catalog.videoModel || "Gemini Omni"} مفعّل (3–15 ثانية مع صوت طبيعي).`
+    : "أضف GEMINI_API_KEY لتفعيل توليد الفيديو عبر Gemini Omni، أو انسخ برومبت الحركة لاستخدامه خارجيًا.";
   if (session.delivery) {
     $("render-note").textContent = session.route.overlay
       ? "استخدم ملف PNG شفافًا للإضافة. يُركّب محليًا داخل المربع المعتمد وبأبعاد الأصل. راجع النتيجة قبل استخدامها."
       : "استخدم مولّد الصور أو حمّل الصورة الناتجة لمراجعتها وحفظها.";
+    if (!$("motion-prompt").value.trim() && session.motionPrompt) {
+      $("motion-prompt").value = session.motionPrompt;
+    }
   }
   showAnalysis();
   showConcepts();
@@ -329,6 +343,47 @@ async function compose(artwork) {
   }
 }
 
+function clearMediaOutputs() {
+  if (resultUrl) URL.revokeObjectURL(resultUrl);
+  resultUrl = undefined;
+  resultBlob = undefined;
+  lastInteractionId = "";
+  splitUrls.forEach((url) => URL.revokeObjectURL(url));
+  splitUrls = [];
+  frameUrls.forEach((url) => URL.revokeObjectURL(url));
+  frameUrls = [];
+  $("preview").replaceChildren();
+  $("download").hidden = true;
+  $("render-result").textContent = "";
+  $("artwork").value = "";
+  $("split-results").replaceChildren();
+  $("motion-prompt").value = "";
+  $("motion-last-frame").value = "";
+  $("video-preview").replaceChildren();
+  $("download-video").hidden = true;
+  $("extract-frames").hidden = true;
+  $("animate-edit").hidden = true;
+  $("video-frames").replaceChildren();
+}
+
+function tileCard(url, label, filename) {
+  const card = node("div", "", "tile-card");
+  const img = node("img");
+  img.src = url;
+  img.alt = label;
+  const link = node("a", label);
+  link.href = url;
+  link.download = filename;
+  card.append(img, link);
+  return card;
+}
+
+async function currentSourceBlob() {
+  if (resultBlob) return resultBlob;
+  if (activePhotos[0]) return activePhotos[0];
+  throw new Error("ولّد صورة أو أرفق صورة أصلية أولًا.");
+}
+
 async function showImage(blob) {
   if (blob.type !== "image/png" || blob.size > 24 * 1024 * 1024) throw new Error("استخدم PNG بحجم أقصاه 24 ميغابايت.");
   const local = URL.createObjectURL(blob);
@@ -338,6 +393,7 @@ async function showImage(blob) {
       ? await compose(picture)
       : { visual: picture, blob, size: `${picture.naturalWidth} × ${picture.naturalHeight}` };
     if (resultUrl) URL.revokeObjectURL(resultUrl);
+    resultBlob = result.blob;
     resultUrl = URL.createObjectURL(result.blob);
     if (!session.route.overlay) {
       result.visual.src = resultUrl;
@@ -350,6 +406,45 @@ async function showImage(blob) {
   } finally {
     URL.revokeObjectURL(local);
   }
+}
+
+async function runAnimation({ editPrevious = false } = {}) {
+  const prompt = $("motion-prompt").value.trim();
+  if (!prompt) throw new Error("اكتب وصف الحركة المطلوبة للفيديو.");
+  const payload = {
+    confirm: true,
+    prompt,
+    duration: Number($("motion-duration").value) || 6,
+    aspectRatio: $("motion-ratio").value,
+    resolution: $("motion-resolution").value,
+  };
+  if (editPrevious) {
+    if (!lastInteractionId) throw new Error("ولّد فيديو أولًا قبل التعديل أو التمديد.");
+    payload.previousInteractionId = lastInteractionId;
+  } else {
+    const source = resultBlob ?? activePhotos[0];
+    if (source) payload.image = await fileAsData(source);
+    const [lastFile] = $("motion-last-frame").files;
+    if (lastFile) {
+      if (lastFile.size > 8 * 1024 * 1024) throw new Error("الحد الأقصى لصورة إطار النهاية 8 ميغابايت.");
+      payload.lastFrame = await fileAsData(lastFile);
+    }
+  }
+  const clip = await api("/api/sessions/" + session.id + "/animate", payload);
+  if (clip.interactionId) lastInteractionId = clip.interactionId;
+  $("animate-edit").hidden = !(catalog.capabilities?.animate && lastInteractionId);
+  const video = node("video");
+  video.controls = true;
+  video.playsInline = true;
+  video.src = clip.url;
+  $("video-preview").replaceChildren(video);
+  $("download-video").href = clip.url;
+  $("download-video").hidden = false;
+  $("extract-frames").hidden = false;
+  frameUrls.forEach((url) => URL.revokeObjectURL(url));
+  frameUrls = [];
+  $("video-frames").replaceChildren();
+  message("status", `الفيديو جاهز (${clip.duration}ث · ${clip.resolution} · ${clip.aspectRatio}).`);
 }
 
 $("photos").addEventListener("change", () => {
@@ -380,13 +475,8 @@ $("intake").addEventListener("submit", (event) => {
     });
     if (previous) await api("/api/sessions/" + previous.id, undefined, "DELETE");
     activePhotos = photos;
-    if (resultUrl) URL.revokeObjectURL(resultUrl);
-    resultUrl = undefined;
-    $("preview").replaceChildren();
+    clearMediaOutputs();
     $("response").value = "";
-    $("download").hidden = true;
-    $("render-result").textContent = "";
-    $("artwork").value = "";
     showSession();
     await showTask();
     $("stage-title").focus();
@@ -426,16 +516,11 @@ $("close-session").addEventListener("click", () => run(async () => {
   session = undefined;
   task = undefined;
   activePhotos = [];
-  if (resultUrl) URL.revokeObjectURL(resultUrl);
-  resultUrl = undefined;
-  $("preview").replaceChildren();
+  clearMediaOutputs();
   $("analysis").replaceChildren();
   $("concepts").replaceChildren();
   $("deliverable").replaceChildren();
   $("response").value = "";
-  $("download").hidden = true;
-  $("render-result").textContent = "";
-  $("artwork").value = "";
   $("close-session").hidden = true;
   $("report").hidden = true;
   $("work").hidden = true;
@@ -451,10 +536,102 @@ $("artwork").addEventListener("change", () => run(async () => {
   const [file] = $("artwork").files;
   if (file) await showImage(file);
 }));
+$("split-local").addEventListener("click", () => run(async () => {
+  const source = await currentSourceBlob();
+  const [cols, rows] = $("split-grid").value.split("x").map(Number);
+  const url = URL.createObjectURL(source);
+  try {
+    const img = await loadImage(url);
+    const tileW = Math.floor(img.naturalWidth / cols);
+    const tileH = Math.floor(img.naturalHeight / rows);
+    if (tileW < 1 || tileH < 1) throw new Error("أبعاد الصورة أصغر من التقسيم المطلوب.");
+    splitUrls.forEach((old) => URL.revokeObjectURL(old));
+    splitUrls = [];
+    const cards = [];
+    let index = 1;
+    for (let r = 0; r < rows; r++) {
+      for (let c = 0; c < cols; c++) {
+        const canvas = node("canvas");
+        canvas.width = tileW;
+        canvas.height = tileH;
+        canvas.getContext("2d").drawImage(img, c * tileW, r * tileH, tileW, tileH, 0, 0, tileW, tileH);
+        const blob = await canvasBlob(canvas);
+        const tileUrl = URL.createObjectURL(blob);
+        splitUrls.push(tileUrl);
+        cards.push(tileCard(tileUrl, `حفظ الجزء ${index}`, `smart-systems-tile-${index}.png`));
+        index++;
+      }
+    }
+    $("split-results").replaceChildren(...cards);
+    message("status", `تم تقسيم الصورة محليًا إلى ${cards.length} أجزاء.`);
+  } finally {
+    URL.revokeObjectURL(url);
+  }
+}, "تقسيم الصورة محليًا جارٍ"));
+$("split-ai").addEventListener("click", () => run(async () => {
+  const source = await currentSourceBlob();
+  const { layers } = await api("/api/sessions/" + session.id + "/split", {
+    confirm: true,
+    image: await fileAsData(source),
+  });
+  splitUrls.forEach((old) => URL.revokeObjectURL(old));
+  splitUrls = [];
+  const cards = layers.map(({ id, label, image }) => tileCard(image, `حفظ: ${label}`, `smart-systems-layer-${id}.png`));
+  $("split-results").replaceChildren(...cards);
+  message("status", `تم فصل ${layers.length} طبقات عبر Gemini Nano Banana.`);
+}, "فصل الطبقات عبر Gemini جارٍ"));
+$("copy-motion").addEventListener("click", async () => {
+  try {
+    await navigator.clipboard.writeText($("motion-prompt").value);
+    message("status", "نُسخ برومبت الحركة.");
+  } catch {
+    $("motion-prompt").focus();
+    $("motion-prompt").select();
+  }
+});
+$("animate").addEventListener("click", () => run(() => runAnimation({ editPrevious: false }), "توليد الفيديو عبر Gemini Omni جارٍ"));
+$("animate-edit").addEventListener("click", () => run(() => runAnimation({ editPrevious: true }), "تعديل / تمديد الفيديو عبر Gemini Omni جارٍ"));
+$("extract-frames").addEventListener("click", () => run(async () => {
+  const video = $("video-preview").querySelector("video");
+  if (!video || !video.src) throw new Error("ولّد فيديو أولًا قبل استخراج الإطارات.");
+  if (video.readyState < 1) {
+    await new Promise((resolve, reject) => {
+      video.addEventListener("loadedmetadata", resolve, { once: true });
+      video.addEventListener("error", () => reject(new Error("تعذّرت قراءة بيانات الفيديو.")), { once: true });
+    });
+  }
+  const duration = Number.isFinite(video.duration) && video.duration > 0 ? video.duration : 1;
+  const points = [
+    ["بداية المقطع", Math.min(0.1, duration * 0.1)],
+    ["منتصف المقطع", duration * 0.5],
+    ["نهاية المقطع", Math.max(0, duration - 0.15)],
+  ];
+  frameUrls.forEach((old) => URL.revokeObjectURL(old));
+  frameUrls = [];
+  const cards = [];
+  for (let i = 0; i < points.length; i++) {
+    const [label, time] = points[i];
+    await new Promise((resolve) => {
+      video.addEventListener("seeked", resolve, { once: true });
+      video.currentTime = time;
+    });
+    const canvas = node("canvas");
+    canvas.width = video.videoWidth;
+    canvas.height = video.videoHeight;
+    canvas.getContext("2d").drawImage(video, 0, 0, canvas.width, canvas.height);
+    const blob = await canvasBlob(canvas);
+    const frameUrl = URL.createObjectURL(blob);
+    frameUrls.push(frameUrl);
+    cards.push(tileCard(frameUrl, `حفظ: ${label}`, `smart-systems-frame-${i + 1}.png`));
+  }
+  $("video-frames").replaceChildren(...cards);
+  message("status", "تم استخراج 3 إطارات PNG من الفيديو.");
+}, "استخراج إطارات الفيديو جارٍ"));
 
 try {
   catalog = await api("/api/catalog");
-  $("library-info").textContent = `${catalog.systems.length} نظامًا · ${catalog.references} مرجعًا بصريًا`;
+  const modeTag = catalog.capabilities?.animate ? ` · ${catalog.provider === "gemini" ? "Gemini" : catalog.provider} (صور + فيديو)` : "";
+  $("library-info").textContent = `${catalog.systems.length} نظامًا · ${catalog.references} مرجعًا بصريًا${modeTag}`;
   for (const [family, label] of Object.entries(catalog.families)) {
     const group = node("optgroup");
     group.label = label;

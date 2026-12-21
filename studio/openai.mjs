@@ -19,6 +19,7 @@ export function openAIProvider({
   }
 
   return {
+    name: "openai",
     available: Boolean(key),
     model,
     imageModel,

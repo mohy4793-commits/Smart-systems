@@ -2,8 +2,9 @@ import assert from "node:assert/strict";
 import { once } from "node:events";
 import { readdir } from "node:fs/promises";
 import { test } from "node:test";
-import { acceptStep, getTask, loadLibrary, newSession, selectS16Chapters } from "./engine.mjs";
+import { acceptStep, decodeImage, getTask, loadLibrary, newSession, selectS16Chapters } from "./engine.mjs";
 import { mechanisms, references, skills, systems } from "./catalog.mjs";
+import { geminiProvider } from "./gemini.mjs";
 import { overlaps, pixelBox, transparentBounds } from "./geometry.mjs";
 import { openAIProvider } from "./openai.mjs";
 import { makeStudio } from "./server.mjs";
@@ -287,4 +288,186 @@ test("s17b and s18-director enforce their named deliverable outputs", () => {
     acceptStep(session, result);
     assert.equal(session.stage, "complete");
   }
+});
+
+test("decodeImage normalizes valid JPEG bytes uploaded with a .PNG MIME header", () => {
+  const jpegBase64 = Buffer.from([0xff, 0xd8, 0xff, 0xe0, 0x00, 0x10, 0x4a, 0x46]).toString("base64");
+  const normalized = decodeImage("data:image/png;base64," + jpegBase64);
+  assert.ok(normalized.startsWith("data:image/jpeg;base64,"));
+  assert.throws(() => decodeImage("data:image/png;base64,AAAA"), /لا يطابق/);
+});
+
+test("Gemini provider runs Interactions API reasoning, Nano Banana render/split, and Omni video polling", async () => {
+  const session = photoSession();
+  acceptStep(session, analysis());
+  session.delivery = delivery(session);
+
+  const calls = [];
+  const fakeMp4 = Buffer.from("00000018667479706d703432", "hex");
+  const pngB64 = png.split(",")[1];
+  let fileChecks = 0;
+
+  const provider = geminiProvider({
+    key: "test-gemini-key",
+    pollIntervalMs: 0,
+    fetcher: async (url, init = {}) => {
+      const method = init.method || "GET";
+      const body = init.body ? JSON.parse(init.body) : null;
+      calls.push({ url, method, headers: init.headers, body });
+
+      if (url.endsWith("/v1beta/interactions") && body.response_format?.type === "text") {
+        return Response.json({
+          id: "int-text-1",
+          status: "completed",
+          steps: [{ type: "model_output", content: [{ type: "text", text: "{\"ok\":true}" }] }],
+        });
+      }
+      if (url.endsWith("/v1beta/interactions") && body.response_format?.type === "image") {
+        return Response.json({
+          id: "int-img-1",
+          status: "completed",
+          steps: [{ type: "model_output", content: [{ type: "image", mime_type: "image/png", data: pngB64 }] }],
+        });
+      }
+      if (url.endsWith("/v1beta/interactions") && body.response_format?.type === "video") {
+        return Response.json({
+          id: body.previous_interaction_id ? "int-vid-2" : "int-vid-1",
+          status: "completed",
+          steps: [{
+            type: "model_output",
+            content: [{
+              type: "video",
+              mime_type: "video/mp4",
+              uri: "https://generativelanguage.googleapis.com/v1beta/files/clip-abc123",
+            }],
+          }],
+        });
+      }
+      if (url.endsWith("/v1beta/files/clip-abc123")) {
+        fileChecks++;
+        return Response.json({ state: fileChecks === 1 ? "PROCESSING" : "ACTIVE" });
+      }
+      if (url.endsWith("/v1beta/files/clip-abc123:download?alt=media")) {
+        return new Response(fakeMp4, { status: 200, headers: { "Content-Type": "video/mp4" } });
+      }
+      return new Response("not found", { status: 404 });
+    },
+  });
+
+  // 1. Reasoning via Interactions API
+  const reasoned = await provider.respond(getTask(session, library), session, library);
+  assert.deepEqual(reasoned, { ok: true });
+  assert.equal(calls[0].headers["x-goog-api-key"], "test-gemini-key");
+  assert.equal(calls[0].body.response_format.mime_type, "application/json");
+  assert.equal(calls[0].body.input.filter((item) => item.type === "image").length, 3);
+
+  // 2. Render isolated artwork via Nano Banana 3
+  const rendered = await provider.render(session);
+  assert.equal(rendered, png);
+
+  // 3. Layer split via Nano Banana 3
+  const splitResult = await provider.split(png);
+  assert.equal(splitResult.layers.length, 3);
+  assert.ok(splitResult.layers.every((layer) => layer.image === png));
+
+  // 4. Video animation with URI polling + lastFrame duration clamp (max 10s)
+  const clip = await provider.animate({
+    prompt: "Slow mist drifting past the stone fortress.",
+    image: png,
+    lastFrame: png,
+    duration: 14,
+    aspectRatio: "9:16",
+    resolution: "720p",
+  });
+  assert.equal(clip.interactionId, "int-vid-1");
+  assert.equal(clip.duration, 10);
+  assert.deepEqual(clip.bytes, fakeMp4);
+  assert.equal(fileChecks, 2);
+
+  // 5. Follow-up edit via previous_interaction_id
+  const edited = await provider.animate({
+    prompt: "Make the lighting slightly warmer.",
+    previousInteractionId: clip.interactionId,
+    duration: 6,
+  });
+  assert.equal(edited.interactionId, "int-vid-2");
+  const editCall = calls.filter((c) => c.body?.response_format?.type === "video").at(-1);
+  assert.equal(editCall.body.previous_interaction_id, "int-vid-1");
+});
+
+test("Gemini provider rejects file download URIs from untrusted origins", async () => {
+  const provider = geminiProvider({
+    key: "test-gemini-key",
+    pollIntervalMs: 0,
+    fetcher: async () => Response.json({
+      id: "int-bad",
+      status: "completed",
+      steps: [{ type: "model_output", content: [{ type: "video", uri: "https://evil.example/v1beta/files/x" }] }],
+    }),
+  });
+  await assert.rejects(() => provider.animate({ prompt: "Test", image: png }), /خارج Google Gemini/);
+});
+
+test("Studio server exposes Gemini split, animate, and video playback endpoints with media-src CSP", async (t) => {
+  const fakeMp4 = Buffer.from("00000018667479706d703432", "hex");
+  const mockGemini = {
+    name: "gemini",
+    available: true,
+    model: "gemini-helium",
+    imageModel: "gemini-nano-banana-3",
+    videoModel: "gemini-omni-1.2-flash",
+    respond: async () => analysis(),
+    render: async () => png,
+    split: async () => ({ layers: [{ id: "background", label: "الخلفية", image: png }] }),
+    animate: async ({ prompt, duration, aspectRatio, resolution }) => ({
+      bytes: fakeMp4,
+      mime: "video/mp4",
+      interactionId: "int-srv-1",
+      duration: duration ?? 6,
+      aspectRatio,
+      resolution,
+    }),
+  };
+  const server = await makeStudio({ library, provider: mockGemini, mediaProvider: mockGemini });
+  t.after(() => new Promise((resolve) => server.close(resolve)));
+  server.listen(0, "127.0.0.1");
+  await once(server, "listening");
+  const origin = "http://127.0.0.1:" + server.address().port;
+  const post = (path, body) => fetch(origin + path, {
+    method: "POST",
+    headers: { Origin: origin, "Content-Type": "application/json" },
+    body: JSON.stringify(body),
+  });
+
+  const home = await fetch(origin + "/");
+  assert.match(home.headers.get("content-security-policy"), /media-src 'self' blob:/);
+  const catalogRes = await (await fetch(origin + "/api/catalog")).json();
+  assert.equal(catalogRes.provider, "gemini");
+  assert.equal(catalogRes.capabilities.split, true);
+  assert.equal(catalogRes.capabilities.animate, true);
+
+  const created = await (await post("/api/sessions", { photos: [png], brief: "تجربة فيديو وطبقات" })).json();
+  const base = "/api/sessions/" + created.id;
+
+  const splitRes = await post(base + "/split", { confirm: true, image: png });
+  assert.equal(splitRes.status, 200);
+  assert.equal((await splitRes.json()).layers.length, 1);
+
+  const animRes = await post(base + "/animate", {
+    confirm: true,
+    prompt: "Subtle drifting mist",
+    image: png,
+    duration: 5,
+    aspectRatio: "9:16",
+    resolution: "720p",
+  });
+  assert.equal(animRes.status, 200);
+  const animData = await animRes.json();
+  assert.equal(animData.interactionId, "int-srv-1");
+  assert.ok(animData.url.startsWith(base + "/video/"));
+
+  const videoRes = await fetch(origin + animData.url);
+  assert.equal(videoRes.status, 200);
+  assert.equal(videoRes.headers.get("content-type"), "video/mp4");
+  assert.deepEqual(Buffer.from(await videoRes.arrayBuffer()), fakeMp4);
 });
