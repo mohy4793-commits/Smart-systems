@@ -1,0 +1,15 @@
+{
+  "name": "smart-systems-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Conceptual visual design systems with a zero-dependency local studio runtime.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "start": "node studio/server.mjs",
+    "test": "node --test studio/studio.test.mjs",
+    "build": "python3 studio/build.py"
+  }
+}

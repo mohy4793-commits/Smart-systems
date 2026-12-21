@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { once } from "node:events";
 import { readdir } from "node:fs/promises";
 import { test } from "node:test";
-import { acceptStep, getTask, loadLibrary, newSession } from "./engine.mjs";
+import { acceptStep, getTask, loadLibrary, newSession, selectS16Chapters } from "./engine.mjs";
 import { mechanisms, references, skills, systems } from "./catalog.mjs";
 import { overlaps, pixelBox, transparentBounds } from "./geometry.mjs";
 import { openAIProvider } from "./openai.mjs";
@@ -237,4 +237,54 @@ test("localhost manual flow runs end-to-end and requires a review before renderi
   const exported = await request(path + "/render", { confirm: true });
   assert.equal((await exported.json()).image, png);
   assert.ok(!(await (await request(path)).text()).includes(png));
+  const closed = await fetch(origin + path, { method: "DELETE", headers: { Origin: origin } });
+  assert.equal(closed.status, 200);
+  assert.equal((await closed.json()).closed, true);
+  assert.equal((await request(path)).status, 404);
+});
+
+test("S16 selects stage-appropriate chapters with intact headings", () => {
+  const source = library.text.get("systems/05-engines/S16-critique-of-the-pure-image-v3.md");
+  const ideasSlice = selectS16Chapters(source, "ideas");
+  assert.ok(ideasSlice.startsWith("# PART 0 — "));
+  assert.match(ideasSlice, /^# PART 8 — /m);
+  assert.match(ideasSlice, /^# PART 9 — /m);
+  assert.match(ideasSlice, /^# PART 10 — /m);
+  assert.doesNotMatch(ideasSlice, /^# PART 22 — /m);
+
+  const deliverSlice = selectS16Chapters(source, "deliver");
+  assert.ok(deliverSlice.startsWith("# PART 0 — "));
+  assert.match(deliverSlice, /^# PART 15 — /m);
+  assert.match(deliverSlice, /^# PART 17 — /m);
+  assert.match(deliverSlice, /^# PART 21 — /m);
+  assert.doesNotMatch(deliverSlice, /^# PART 22 — /m);
+});
+
+test("s17b and s18-director enforce their named deliverable outputs", () => {
+  for (const [systemId, requiredNames] of [
+    ["s17b", ["الاتجاه الأول", "الاتجاه الثاني", "الاتجاه الثالث"]],
+    ["s18-director", ["عُدّة الهوية", "الاتجاه الأول", "الاتجاه الثاني", "الاتجاه الثالث", "خريطة التصميم"]],
+  ]) {
+    const session = newSession({ brief: "مهمة تصميم متعددة الاتجاهات لمنتج واضح.", systemId });
+    const findings = {
+      ...analysis(),
+      observations: [
+        { id: 1, source: 0, where: "النص", visible: "موضوع واضح ومحدد" },
+        { id: 2, source: 0, where: "النص", visible: "جمهور مستهدف محدد" },
+      ],
+      peopleInOriginal: false,
+      protected: [],
+    };
+    findings.readings[0].evidence = [1, 2];
+    findings.readings[1].evidence = [1, 2];
+    acceptStep(session, findings);
+    acceptStep(session, board(session));
+    acceptStep(session, proof(session));
+    acceptStep(session, reviews(session, 1));
+    assert.throws(() => acceptStep(session, delivery(session)), /المخرجات/);
+    const result = delivery(session);
+    result.outputs = requiredNames.map((name) => ({ name, specification: "مواصفة واضحة ومحددة." }));
+    acceptStep(session, result);
+    assert.equal(session.stage, "complete");
+  }
 });

@@ -26,4 +26,4 @@ description: >-
 
 ## المرجع
 
-كتاب Massimo Vignelli، *The Vignelli Canon*. بُنيت المهارة على المعنى والتركيب وقابلية الفهم، وعلى فصول *Grids, Margins, Columns and Modules* و*Layouts* و*Identity and Diversity* و*White Space*. [النص المرجعي](https://github.com/mohy4793-commits/Smart-systems/blob/eec115555b9af27171023124fa4c8a3736411979/The%20Vignelli%20Canon.md)
+كتاب Massimo Vignelli، *The Vignelli Canon*. بُنيت المهارة على المعنى والتركيب وقابلية الفهم، وعلى فصول *Grids, Margins, Columns and Modules* و*Layouts* و*Identity and Diversity* و*White Space*.
