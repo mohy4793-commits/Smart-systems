@@ -84,8 +84,17 @@ details { min-width: 0; overflow-wrap: anywhere; }
 .idea p, .result p { margin-bottom: 5px; }
 .prompt { white-space: pre-wrap; overflow-wrap: anywhere; background: #eeeae0; padding: 10px; border-radius: 5px; }
 .render-actions { display: grid; gap: 7px; }
-#preview:empty { display: none; }
-#preview img, #preview canvas { display: block; max-width: 100%; height: auto; border: 1px solid var(--rule); }
+#preview:empty, #split-results:empty, #video-preview:empty, #video-frames:empty { display: none; }
+#preview img, #preview canvas, .video-preview video { display: block; max-width: 100%; height: auto; border: 1px solid var(--rule); border-radius: 6px; }
+.tool-panel { margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--rule); }
+.tool-panel > * + * { margin-top: 8px; }
+.inline-controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.inline-controls select { width: auto; }
+.motion-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; }
+.tile-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-top: 10px; }
+.tile-card { display: grid; gap: 6px; border: 1px solid var(--rule); border-radius: 6px; padding: 8px; background: white; }
+.tile-card img { display: block; width: 100%; height: 140px; object-fit: contain; background: #efede2; border-radius: 4px; }
+.tile-card a { font-size: 13px; color: var(--ink); font-weight: 600; }
 @media (max-width: 720px) {
   .frame { width: calc(100% - 24px); }
   .workspace { grid-template-columns: 1fr; }
